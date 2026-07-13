@@ -51,6 +51,701 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="icon-192.svg">
 <link rel="manifest" href="manifest.json">
+<!-- Google consent mode default (deny until user chooses) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{
+  ad_storage: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+// Restore if previously accepted
+if(localStorage.getItem('cookie-consent') === 'accepted'){
+  gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted'});
+}
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1EMNHK4YX2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EMNHK4YX2');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3792288400696045" crossorigin="anonymous"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:#1A2E1A;--forest-mid:#2D4A2D;--forest-light:#3D6B3D;
+  --lime:#A8D835;--lime-dark:#8CB82A;--lime-pale:#EEF7CC;
+  --cream:#F5F2EC;--stone:#C4B99A;--stone-light:#EAE5D8;
+  --white:#fff;--text-dark:#111810;--text-mid:#4A5A4A;--text-light:#7A8A7A;
+  --red:#E84040;--blue:#3B7DD8;--orange:#E88C30;--purple:#7B5EA7;--teal:#2A8A7A;
+  --r:12px;--rl:20px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{max-width:100%;overflow-x:hidden;font-family:'Inter',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding-top:env(safe-area-inset-top,0);background:rgba(26,46,26,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:60px;border-bottom:1px solid rgba(168,216,53,.12)}
+.nav-logo{display:flex;align-items:center;gap:.5rem;text-decoration:none;flex-shrink:0}
+.nav-logo-icon{width:30px;height:30px;background:var(--lime);border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--forest)}
+.nav-logo-text{font-family:'Syne',sans-serif;font-weight:800;font-size:1.25rem;color:var(--cream)}
+
+.nav-links{display:flex;gap:1.4rem;list-style:none}
+.nav-links a{color:rgba(245,242,236,.7);text-decoration:none;font-size:.85rem;font-weight:500;transition:color .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--lime)}
+.nav-cta{background:var(--lime);color:var(--forest);font-weight:700;font-size:.82rem;padding:.45rem 1.1rem;border-radius:50px;text-decoration:none;transition:all .15s;white-space:nowrap;flex-shrink:0}
+.nav-cta:hover{background:var(--lime-dark)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--cream);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-menu{display:none;position:fixed;top:60px;left:0;right:0;background:rgba(26,46,26,.98);backdrop-filter:blur(14px);z-index:199;padding:1.25rem 5%;border-bottom:1px solid rgba(168,216,53,.12)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;color:rgba(245,242,236,.8);text-decoration:none;font-size:1rem;font-weight:500;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu a:hover{color:var(--lime)}
+
+/* SECTIONS */
+.section{padding:60px 5%}
+.section.dark{background:var(--forest)}
+.section.white{background:var(--white)}
+.section.stone{background:var(--stone-light)}
+.s-eye{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-dark);margin-bottom:.5rem}
+.s-eye.light{color:var(--lime)}
+.s-title{font-family:'Syne',sans-serif;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:800;letter-spacing:-.5px;color:var(--forest);line-height:1.1;margin-bottom:.75rem}
+.s-title.light{color:var(--cream)}
+.s-sub{font-size:.92rem;color:var(--text-mid);line-height:1.75;max-width:520px;margin-bottom:2rem}
+.s-sub.light{color:rgba(245,242,236,.6)}
+
+/* BUTTONS */
+.btn{display:inline-block;font-family:'Inter',sans-serif;font-weight:700;font-size:.86rem;padding:.68rem 1.5rem;border-radius:50px;border:none;cursor:pointer;transition:all .18s;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.btn-lime{background:var(--lime);color:var(--forest)}
+.btn-lime:hover{background:var(--lime-dark)}
+.btn-dark{background:var(--forest);color:var(--cream)}
+.btn-dark:hover{background:var(--forest-mid)}
+.btn-outline-lime{background:transparent;border:2px solid var(--lime);color:var(--lime)}
+.btn-outline-lime:hover{background:var(--lime);color:var(--forest)}
+.btn-outline-dark{background:transparent;border:2px solid var(--forest);color:var(--forest)}
+.btn-outline-dark:hover{background:var(--forest);color:var(--cream)}
+.btn-sm{font-size:.76rem;padding:.45rem .95rem}
+
+/* GRIDS */
+.ga-sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+/* BADGE */
+.badge{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.18rem .58rem;border-radius:50px}
+.badge.g{background:rgba(168,216,53,.2);color:var(--lime-dark)}
+.badge.r{background:rgba(232,64,64,.12);color:#c43030}
+.badge.b{background:rgba(59,125,216,.12);color:#2a62b8}
+.badge.o{background:rgba(232,140,48,.12);color:#b06018}
+.badge.p{background:rgba(123,94,167,.12);color:#5a3a90}
+
+/* HERO */
+.hero-home{background:var(--forest);padding:75px 5% 0;display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:flex-start;position:relative;overflow:hidden;min-height:calc(100vh - 60px);max-width:100%;width:100%}
+.hero-home::before{content:'';position:absolute;top:-100px;right:-80px;width:min(450px,70vw);height:min(450px,70vw);border-radius:50%;background:rgba(168,216,53,.04);pointer-events:none;overflow:hidden}
+.hero-left{padding:2rem 0 3rem;position:relative;z-index:1}
+.hero-eyebrow{display:inline-block;background:rgba(168,216,53,.15);color:var(--lime);font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.28rem .8rem;border-radius:50px;margin-bottom:1.1rem;border:1px solid rgba(168,216,53,.3)}
+.hero-h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.2rem,3.8vw,3.2rem);line-height:1.06;letter-spacing:-1.2px;color:var(--cream);margin-bottom:1rem}
+.hero-h1 em{color:var(--lime);font-style:normal}
+.hero-sub{font-size:.95rem;color:rgba(245,242,236,.62);line-height:1.75;margin-bottom:1.5rem;max-width:430px}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.hero-stats{display:flex;gap:1.75rem;flex-wrap:wrap}
+.sn{font-family:'Syne',sans-serif;font-size:1.9rem;font-weight:800;color:var(--lime);line-height:1}
+.sl{font-size:.72rem;color:rgba(245,242,236,.45);margin-top:2px}
+
+/* QUIZ CARD */
+.quiz-card{background:var(--cream);border-radius:var(--rl) var(--rl) 0 0;padding:2rem;box-shadow:0 -20px 60px rgba(0,0,0,.45);position:relative;z-index:1;align-self:end;margin-top:2rem}
+.quiz-card h2{font-family:'Syne',sans-serif;font-weight:800;font-size:1.25rem;color:var(--forest);margin-bottom:.2rem}
+.quiz-card>p{font-size:.77rem;color:var(--text-light);margin-bottom:1.1rem}
+.qprog{display:flex;gap:.4rem;margin-bottom:1.1rem}
+.qp-dot{height:3px;flex:1;border-radius:2px;background:var(--stone-light);transition:background .3s}
+.qp-dot.on{background:var(--lime)}
+.qstep{display:none}.qstep.active{display:block;animation:fadeIn .22s ease}
+.ql{font-size:.68rem;font-weight:700;color:var(--text-mid);text-transform:uppercase;letter-spacing:.09em;margin-bottom:.65rem}
+.bt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:.75rem}
+.bt-btn{border:1.5px solid var(--stone-light);background:white;border-radius:var(--r);padding:.85rem .35rem;cursor:pointer;text-align:center;transition:all .15s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn:hover,.bt-btn.sel{border-color:var(--lime-dark);background:rgba(168,216,53,.1)}
+.bt-icon{font-size:1.5rem;display:block;margin-bottom:.28rem}
+.bt-n{font-size:.78rem;font-weight:700;color:var(--forest);display:block}
+.bt-d{font-size:.64rem;color:var(--text-light)}
+.qrow{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-bottom:.65rem}
+.qf label{display:block;font-size:.67rem;font-weight:700;color:var(--text-mid);margin-bottom:.28rem;text-transform:uppercase;letter-spacing:.06em}
+.qf input,.qf select{width:100%;padding:.58rem .78rem;border:1.5px solid var(--stone-light);border-radius:8px;font-family:inherit;font-size:.88rem;color:var(--text-dark);background:white;outline:none;transition:border .15s;-webkit-appearance:none;appearance:none}
+.qf input:focus,.qf select:focus{border-color:var(--lime-dark)}
+.goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-bottom:.75rem}
+.g-btn{border:1.5px solid var(--stone-light);background:white;border-radius:var(--r);padding:.72rem;cursor:pointer;text-align:left;transition:all .15s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.g-btn:hover,.g-btn.sel{border-color:var(--lime-dark);background:rgba(168,216,53,.1)}
+.g-icon{font-size:.95rem;display:block;margin-bottom:.14rem}
+.g-name{font-size:.8rem;font-weight:700;color:var(--forest)}
+.g-sub{font-size:.64rem;color:var(--text-light)}
+.qbtn-row{display:flex;gap:.45rem;margin-top:.45rem}
+.qbtn{flex:1;padding:.78rem;background:var(--lime);color:var(--forest);font-family:inherit;font-weight:700;font-size:.88rem;border:none;border-radius:50px;cursor:pointer;transition:all .15s;-webkit-tap-highlight-color:transparent}
+.qbtn:hover{background:var(--lime-dark)}
+.qbtn:active{transform:scale(.98)}
+.qbtn:disabled{opacity:.42;cursor:not-allowed}
+.qbtn.sec{background:none;border:1.5px solid var(--stone);color:var(--text-mid);flex:0 0 auto;padding:.55rem 1rem}
+
+/* FEATURES */
+.feat-strip{background:var(--lime);padding:1.75rem 5%;display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap;justify-content:space-between;overflow:hidden;width:100%}
+.fi{display:flex;align-items:center;gap:.5rem}
+.fi-icon{font-size:1.25rem}
+.fi strong{font-size:.84rem;color:var(--forest);font-weight:700;display:block}
+.fi span{font-size:.7rem;color:rgba(26,46,26,.62)}
+
+/* DIET OVERVIEW CARDS */
+.ov-card{background:var(--white);border-radius:var(--rl);border:1px solid var(--stone-light);overflow:hidden;cursor:pointer;transition:all .22s;text-decoration:none;display:block;position:relative;-webkit-tap-highlight-color:transparent}
+.ov-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px}
+.oc-fl::before{background:var(--red)}.oc-mg::before{background:var(--lime-dark)}.oc-wl::before{background:var(--blue)}.oc-kt::before{background:var(--purple)}.oc-vg::before{background:var(--teal)}.oc-if::before{background:var(--orange)}
+.ov-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.1)}
+.oc-body{padding:1.2rem}
+.oc-icon{font-size:1.6rem;margin-bottom:.5rem}
+.oc-title{font-family:'Syne',sans-serif;font-size:.95rem;font-weight:800;color:var(--forest);margin-bottom:.3rem}
+.oc-sub{font-size:.76rem;color:var(--text-light);line-height:1.55;margin-bottom:.7rem}
+.oc-stats{display:flex;gap:.4rem;flex-wrap:wrap}
+.oc-stat{font-size:.64rem;font-weight:600;background:var(--cream);color:var(--text-mid);padding:.15rem .48rem;border-radius:4px}
+
+/* EXERCISE CARDS */
+.ex-card{background:var(--white);border-radius:var(--r);border:1px solid var(--stone-light);overflow:hidden;transition:all .2s;text-decoration:none;display:block;-webkit-tap-highlight-color:transparent}
+.ex-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.1)}
+.ex-img{width:100%;height:130px;object-fit:cover;display:block;background:var(--forest)}
+.ex-img-placeholder{width:100%;height:130px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,var(--forest),var(--forest-mid))}
+.ex-info{padding:.85rem}
+.ex-info h4{font-size:.88rem;font-weight:700;color:var(--forest);margin-bottom:.2rem}
+.ex-info p{font-size:.74rem;color:var(--text-light);line-height:1.45;margin-bottom:.5rem}
+.ex-tags{display:flex;gap:.3rem;flex-wrap:wrap}
+
+/* TOOLS */
+.tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.75rem}
+.tool-card{background:var(--forest);border-radius:var(--rl);padding:1.65rem;color:var(--cream)}
+.tool-card h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:var(--cream);margin-bottom:1rem}
+.tf-row{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-bottom:.6rem}
+.tf label{display:block;font-size:.67rem;font-weight:700;color:rgba(245,242,236,.5);margin-bottom:.26rem;text-transform:uppercase;letter-spacing:.06em}
+.tf input,.tf select{width:100%;padding:.55rem .75rem;border:1.5px solid rgba(255,255,255,.15);border-radius:8px;background:rgba(255,255,255,.07);color:var(--cream);font-family:inherit;font-size:.86rem;outline:none;transition:border .15s;-webkit-appearance:none;appearance:none}
+.tf input:focus,.tf select:focus{border-color:var(--lime)}
+.tf select option{background:#1A2E1A}
+.tool-result{background:rgba(168,216,53,.1);border:1px solid rgba(168,216,53,.22);border-radius:var(--r);padding:.88rem;margin-top:.6rem;display:none}
+.tool-result.show{display:block;animation:fadeIn .28s ease}
+.tr-big{font-family:'Syne',sans-serif;font-size:1.9rem;font-weight:800;color:var(--lime);line-height:1}
+.tr-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;text-align:center;margin-top:.55rem}
+.tr-item .trn{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:800}
+.tr-item .trl{font-size:.6rem;color:rgba(245,242,236,.45);margin-top:2px}
+.bmi-scale{display:flex;height:6px;border-radius:3px;overflow:hidden;margin:.75rem 0 .3rem}
+.bmi-u{flex:1;background:#3B7DD8}.bmi-n{flex:1;background:var(--lime)}.bmi-ov{flex:1;background:var(--orange)}.bmi-ob{flex:1;background:var(--red)}
+.bmi-scale-labels{display:flex;justify-content:space-between;font-size:.58rem;color:rgba(245,242,236,.38)}
+
+/* TIPS */
+.tip-card{background:var(--white);border-radius:var(--rl);border:1px solid var(--stone-light);padding:1.2rem;display:flex;gap:.8rem;align-items:flex-start}
+.tip-icon{font-size:1.5rem;flex-shrink:0}
+.tip-body h4{font-size:.86rem;font-weight:700;color:var(--forest);margin-bottom:.25rem}
+.tip-body p{font-size:.76rem;color:var(--text-light);line-height:1.6}
+
+/* AD SLOTS */
+.ad-slot{text-align:center;padding:.75rem 5%;background:rgba(0,0,0,.03);border-top:1px solid var(--stone-light);border-bottom:1px solid var(--stone-light)}
+.ad-rect{text-align:center;padding:1.25rem 5%}
+
+/* CTA */
+.cta-band{background:var(--lime);padding:55px 5%;text-align:center}
+.cta-band h2{font-family:'Syne',sans-serif;font-size:clamp(1.7rem,3.5vw,2.7rem);font-weight:800;color:var(--forest);letter-spacing:-.7px;margin-bottom:.8rem}
+.cta-band p{font-size:.95rem;color:rgba(26,46,26,.65);margin-bottom:1.75rem}
+.cta-btns{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+
+/* FOOTER */
+footer{background:#0B160B;padding:3rem 5% 1.5rem;overflow:hidden;width:100%;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:1.75rem}
+.footer-brand p{font-size:.78rem;color:rgba(245,242,236,.36);margin-top:.65rem;line-height:1.62}
+.footer-col h4{font-size:.68rem;font-weight:700;color:rgba(245,242,236,.36);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.75rem}
+.footer-col a{display:block;font-size:.8rem;color:rgba(245,242,236,.4);text-decoration:none;margin-bottom:.48rem;transition:color .15s}
+.footer-col a:hover{color:var(--lime)}
+.footer-btm{background:#0B160B;padding:.8rem 5%;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.footer-btm p{font-size:.72rem;color:rgba(245,242,236,.2)}
+.footer-btm-links{display:flex;gap:1.1rem}
+.footer-btm-links a{font-size:.72rem;color:rgba(245,242,236,.28);text-decoration:none;transition:color .15s}
+.footer-btm-links a:hover{color:var(--lime)}
+
+/* INSTALL BANNER */
+.install-banner{position:fixed;bottom:0;left:0;right:0;z-index:300;background:var(--forest);border-top:1px solid rgba(168,216,53,.2);padding:.9rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;transform:translateY(100%);transition:transform .35s ease;box-shadow:0 -4px 24px rgba(0,0,0,.3)}
+.install-banner.show{transform:translateY(0)}
+.install-banner p{font-size:.84rem;color:var(--cream);line-height:1.4;flex:1}
+.install-banner p span{color:var(--lime);font-weight:700}
+.ib-btns{display:flex;gap:.5rem;flex-shrink:0}
+.ib-install{background:var(--lime);color:var(--forest);border:none;font-family:inherit;font-weight:700;font-size:.82rem;padding:.5rem 1.1rem;border-radius:50px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ib-dismiss{background:none;border:1px solid rgba(255,255,255,.2);color:rgba(245,242,236,.6);font-family:inherit;font-size:.78rem;padding:.5rem .85rem;border-radius:50px;cursor:pointer}
+
+@keyframes fadeIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+
+/* MOBILE */
+@media(max-width:900px){
+  .hero-home{grid-template-columns:1fr;padding:75px 5% 0;min-height:auto}
+  .hero-left{padding:1.5rem 0 0}
+  .quiz-card{border-radius:var(--rl);margin-top:1.5rem}
+  footer{grid-template-columns:1fr 1fr;gap:1.25rem}
+  .tools-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  nav{padding:0 4%}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .nav-cta{display:none}
+  .section{padding:48px 4%}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .hero-h1{font-size:2.2rem}
+  footer{grid-template-columns:1fr 1fr}
+  .feat-strip{gap:.85rem}
+  .hero-btns{gap:.55rem}
+  .qrow{grid-template-columns:1fr 1fr}
+  .cta-btns{flex-direction:column;align-items:center}
+}
+@media(max-width:400px){
+  .hero-h1{font-size:1.9rem}
+  .bt-grid{gap:.35rem}
+  .goal-grid{grid-template-columns:1fr 1fr}
+  footer{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media(display-mode:standalone){
+  nav{padding-top:env(safe-area-inset-top,44px)}
+  body{padding-top:0}
+  .hero-home,.page-hero,.result-hero,.about-hero{padding-top:calc(env(safe-area-inset-top,44px) + 80px) !important}
+}
+@supports(-webkit-touch-callout:none){
+  @media(display-mode:standalone){
+    nav{padding-top:44px;height:auto;min-height:60px;padding-bottom:0}
+  }
+}
+
+/* ── COOKIE CONSENT BANNER ──────────────────────────────── */
+#cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:400;background:#111810;border-top:2px solid rgba(168,216,53,.3);padding:1.1rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;transform:translateY(100%);transition:transform .4s ease;box-shadow:0 -4px 30px rgba(0,0,0,.5)}
+#cookie-banner.show{transform:translateY(0)}
+.cb-text{flex:1;min-width:200px}
+.cb-text p{font-size:.82rem;color:rgba(245,242,236,.8);line-height:1.6;margin:0}
+.cb-text a{color:var(--lime);text-decoration:underline}
+.cb-btns{display:flex;gap:.6rem;flex-shrink:0;flex-wrap:wrap}
+.cb-accept{background:var(--lime);color:var(--forest);border:none;font-family:inherit;font-weight:700;font-size:.82rem;padding:.55rem 1.25rem;border-radius:50px;cursor:pointer;transition:all .15s;-webkit-tap-highlight-color:transparent}
+.cb-accept:hover{background:var(--lime-dark)}
+.cb-decline{background:none;border:1px solid rgba(255,255,255,.2);color:rgba(245,242,236,.6);font-family:inherit;font-size:.78rem;padding:.52rem .95rem;border-radius:50px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cb-settings{background:none;border:none;color:rgba(245,242,236,.4);font-family:inherit;font-size:.75rem;padding:.52rem .7rem;cursor:pointer;text-decoration:underline}
+@media(max-width:480px){#cookie-banner{padding:.9rem 4%}.cb-btns{width:100%}.cb-accept,.cb-decline{flex:1;text-align:center}}
+
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">
+    <div class="nav-logo-icon">F</div>
+    <span class="nav-logo-text">Formly</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/" class="active">Home</a></li>
+    <li><a href="/exercises">Exercises</a></li>
+    <li><a href="/diet">Diet Plans</a></li>
+    <li><a href="/guides">Guides</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/about">About</a></li>
+  </ul>
+  <a href="#quiz" class="nav-cta">Get My Plan</a>
+  <button class="hamburger" id="ham" aria-label="Menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mob-menu">
+  <a href="/">Home</a>
+  <a href="/exercises">Exercises</a>
+  <a href="/diet">Diet Plans</a>
+  <a href="/guides">Guides</a>
+  <a href="/blog">Blog</a>
+  <a href="/about">About</a>
+  <a href="/contact">Contact</a>
+  <a href="/#quiz" style="color:var(--lime);font-weight:700;border-bottom:none;margin-top:.5rem">→ Get My Plan</a>
+</div>
+
+<!-- HERO -->
+<section class="hero-home" id="quiz">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Science-backed · Personalised · Free</div>
+    <h1 class="hero-h1">Built for <em>your</em> body,<br>not everyone else's</h1>
+    <p class="hero-sub">Answer 3 quick questions and get a personalised exercise programme, diet strategy, and calorie target — free, no sign-up needed.</p>
+    <div class="hero-btns">
+      <a href="/diet" class="btn btn-lime">Explore Diet Plans</a>
+      <a href="/exercises" class="btn btn-outline-lime">Exercise Library</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="sn">20+</div><div class="sl">Diet plans</div></div>
+      <div><div class="sn">50+</div><div class="sl">Exercises</div></div>
+      <div><div class="sn">8</div><div class="sl">Goal categories</div></div>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="quiz-card">
+    <h2>Find your perfect plan</h2>
+    <p>60 seconds · no sign-up needed</p>
+    <div class="qprog"><div class="qp-dot on" id="d1"></div><div class="qp-dot" id="d2"></div><div class="qp-dot" id="d3"></div></div>
+
+    <!-- STEP 1 -->
+    <div class="qstep active" id="s1">
+      <div class="ql">Step 1 of 3 — Body type</div>
+      <div class="bt-grid">
+        <button class="bt-btn" onclick="selBT(this,'ectomorph')"><span class="bt-icon">🧍</span><span class="bt-n">Ectomorph</span><span class="bt-d">Lean, hard gainer</span></button>
+        <button class="bt-btn" onclick="selBT(this,'mesomorph')"><span class="bt-icon">💪</span><span class="bt-n">Mesomorph</span><span class="bt-d">Athletic build</span></button>
+        <button class="bt-btn" onclick="selBT(this,'endomorph')"><span class="bt-icon">🏋️</span><span class="bt-n">Endomorph</span><span class="bt-d">Gains fat easily</span></button>
+      </div>
+      <div style="background:var(--stone-light);border-radius:8px;padding:.5rem .75rem;font-size:.72rem;color:var(--text-mid);margin-bottom:.75rem;line-height:1.55"><strong>Not sure?</strong> Ectomorph = naturally slim. Mesomorph = naturally athletic. Endomorph = broader frame, gains weight easily.</div>
+      <button class="qbtn" id="n1" onclick="goS(2)" disabled>Next →</button>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="qstep" id="s2">
+      <div class="ql">Step 2 of 3 — Your stats</div>
+      <div class="qrow">
+        <div class="qf"><label>Age</label><input type="number" id="qa" min="13" max="80" placeholder="28" inputmode="numeric" oninput="chk2()"></div>
+        <div class="qf"><label>Weight (kg)</label><input type="number" id="qw" min="30" max="300" placeholder="75" inputmode="numeric" oninput="chk2()"></div>
+        <div class="qf"><label>Height (cm)</label><input type="number" id="qh" min="100" max="250" placeholder="178" inputmode="numeric" oninput="chk2()"></div>
+        <div class="qf"><label>Sex</label><select id="qs" onchange="chk2()"><option value="">Select…</option><option value="male">Male</option><option value="female">Female</option></select></div>
+      </div>
+      <div class="qf" style="margin-bottom:.75rem"><label>Activity level</label>
+        <select id="qact" onchange="chk2()">
+          <option value="">Select…</option>
+          <option value="1.2">Sedentary (desk job)</option>
+          <option value="1.375">Light (1–2 workouts/week)</option>
+          <option value="1.55">Moderate (3–4/week)</option>
+          <option value="1.725">Very active (5–6/week)</option>
+          <option value="1.9">Athlete / physical job</option>
+        </select>
+      </div>
+      <div class="qbtn-row"><button class="qbtn sec" onclick="goS(1)">← Back</button><button class="qbtn" id="n2" onclick="goS(3)" disabled>Next →</button></div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="qstep" id="s3">
+      <div class="ql">Step 3 of 3 — Primary goal</div>
+      <div class="goal-grid">
+        <button class="g-btn" onclick="selG(this,'fat-loss')"><span class="g-icon">🔥</span><span class="g-name">Lose fat</span><span class="g-sub">Burn fat, stay lean</span></button>
+        <button class="g-btn" onclick="selG(this,'muscle')"><span class="g-icon">💪</span><span class="g-name">Build muscle</span><span class="g-sub">Gain size &amp; strength</span></button>
+        <button class="g-btn" onclick="selG(this,'weight-loss')"><span class="g-icon">⚖️</span><span class="g-name">Lose weight</span><span class="g-sub">Sustainable reduction</span></button>
+        <button class="g-btn" onclick="selG(this,'recomp')"><span class="g-icon">🔄</span><span class="g-name">Recomp</span><span class="g-sub">Lose fat + gain muscle</span></button>
+        <button class="g-btn" onclick="selG(this,'strength')"><span class="g-icon">⚡</span><span class="g-name">Get stronger</span><span class="g-sub">Raw power</span></button>
+        <button class="g-btn" onclick="selG(this,'performance')"><span class="g-icon">🏃</span><span class="g-name">Performance</span><span class="g-sub">Endurance &amp; fitness</span></button>
+      </div>
+      <div class="qbtn-row"><button class="qbtn sec" onclick="goS(2)">← Back</button><button class="qbtn" id="n3" onclick="goResult()" disabled>Get my plan ✓</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- AD -->
+<div class="ad-slot">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3792288400696045" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+
+<!-- FEATURES -->
+<div class="feat-strip">
+  <div class="fi"><span class="fi-icon">🧬</span><div><strong>Science-based</strong><span>Every plan research-backed</span></div></div>
+  <div class="fi"><span class="fi-icon">👤</span><div><strong>Personalised</strong><span>Matched to your body</span></div></div>
+  <div class="fi"><span class="fi-icon">🍽️</span><div><strong>20+ diet plans</strong><span>Every goal covered</span></div></div>
+  <div class="fi"><span class="fi-icon">💪</span><div><strong>50+ exercises</strong><span>With form cues</span></div></div>
+  <div class="fi"><span class="fi-icon">🆓</span><div><strong>Always free</strong><span>No paywalls, ever</span></div></div>
+</div>
+
+<!-- DIET OVERVIEW -->
+<section class="section white">
+  <div class="s-eye">Diet plans</div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.75rem">
+    <div><div class="s-title" style="margin-bottom:.3rem">Every diet goal, covered</div><p class="s-sub" style="margin-bottom:0">From aggressive fat loss to clean bulking — plans for men and women with full macro breakdowns.</p></div>
+    <a href="/diet" class="btn btn-dark btn-sm">All diet plans →</a>
+  </div>
+  <div class="ga-sm">
+    <a href="/diet#fat-loss" class="ov-card oc-fl"><div class="oc-body"><div class="oc-icon">🔥</div><div class="oc-title">Fat loss plans</div><div class="oc-sub">High-protein deficit to burn fat while keeping muscle.</div><div class="oc-stats"><span class="oc-stat">6 plans</span><span class="oc-stat">Men & Women</span><span class="oc-stat">1,200–1,800 kcal</span></div></div></a>
+    <a href="/diet#weight-loss" class="ov-card oc-wl"><div class="oc-body"><div class="oc-icon">⚖️</div><div class="oc-title">Weight loss plans</div><div class="oc-sub">Sustainable reduction. Mediterranean, DASH &amp; whole-food.</div><div class="oc-stats"><span class="oc-stat">5 plans</span><span class="oc-stat">All levels</span></div></div></a>
+    <a href="/diet#muscle-gain" class="ov-card oc-mg"><div class="oc-body"><div class="oc-icon">💪</div><div class="oc-title">Muscle gain plans</div><div class="oc-sub">High-protein surplus for serious muscle growth.</div><div class="oc-stats"><span class="oc-stat">5 plans</span><span class="oc-stat">Men & Women</span></div></div></a>
+    <a href="/diet#keto" class="ov-card oc-kt"><div class="oc-body"><div class="oc-icon">🥑</div><div class="oc-title">Keto &amp; low-carb</div><div class="oc-sub">Standard, lazy, cyclical keto and carnivore.</div><div class="oc-stats"><span class="oc-stat">4 plans</span><span class="oc-stat">&lt;50g carbs/day</span></div></div></a>
+    <a href="/diet#if" class="ov-card oc-if"><div class="oc-body"><div class="oc-icon">⏱️</div><div class="oc-title">Intermittent fasting</div><div class="oc-sub">16:8, 18:6, 5:2 and OMAD protocols.</div><div class="oc-stats"><span class="oc-stat">4 protocols</span></div></div></a>
+    <a href="/diet#vegan" class="ov-card oc-vg"><div class="oc-body"><div class="oc-icon">🌱</div><div class="oc-title">Vegan &amp; plant-based</div><div class="oc-sub">Complete plans with all key nutrients covered.</div><div class="oc-stats"><span class="oc-stat">3 plans</span></div></div></a>
+    <a href="/diet#special" class="ov-card oc-kt"><div class="oc-body"><div class="oc-icon">🩺</div><div class="oc-title">Special &amp; therapeutic</div><div class="oc-sub">Insulin resistance, PCOS, menopause, cardiovascular.</div><div class="oc-stats"><span class="oc-stat">4 plans</span></div></div></a>
+    <a href="/diet#recomp" class="ov-card oc-if"><div class="oc-body"><div class="oc-icon">🔄</div><div class="oc-title">Body recomp</div><div class="oc-sub">Lose fat and build muscle simultaneously.</div><div class="oc-stats"><span class="oc-stat">3 plans</span></div></div></a>
+  </div>
+</section>
+
+<!-- AD -->
+<div class="ad-slot">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3792288400696045" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+
+<!-- TOOLS -->
+<section class="section stone" style="padding-bottom:55px">
+  <div class="s-eye">Free calculators</div>
+  <div class="s-title">Know your numbers</div>
+  <p class="s-sub" style="margin-bottom:0">Your BMI and daily calorie needs are the foundation of any fitness plan.</p>
+  <div class="tools-grid">
+    <div class="tool-card">
+      <h3>📊 BMI Calculator</h3>
+      <div class="tf-row">
+        <div class="tf"><label>Weight (kg)</label><input type="number" id="bw" placeholder="75" inputmode="numeric" oninput="calcBMI()"></div>
+        <div class="tf"><label>Height (cm)</label><input type="number" id="bh" placeholder="178" inputmode="numeric" oninput="calcBMI()"></div>
+      </div>
+      <div class="tool-result" id="bmi-res">
+        <div class="tr-big" id="bmi-v">—</div>
+        <div id="bmi-cat" style="font-size:.82rem;font-weight:600;margin-top:.25rem"></div>
+        <div class="bmi-scale"><div class="bmi-u"></div><div class="bmi-n"></div><div class="bmi-ov"></div><div class="bmi-ob"></div></div>
+        <div class="bmi-scale-labels"><span>Under</span><span>Normal</span><span>Over</span><span>Obese</span></div>
+        <div id="bmi-tip" style="font-size:.72rem;color:rgba(245,242,236,.55);margin-top:.6rem;line-height:1.6"></div>
+      </div>
+    </div>
+    <div class="tool-card">
+      <h3>⚡ TDEE Calculator</h3>
+      <div class="tf-row">
+        <div class="tf"><label>Weight (kg)</label><input type="number" id="tw" placeholder="75" inputmode="numeric" oninput="calcTDEE()"></div>
+        <div class="tf"><label>Height (cm)</label><input type="number" id="th" placeholder="178" inputmode="numeric" oninput="calcTDEE()"></div>
+        <div class="tf"><label>Age</label><input type="number" id="ta" placeholder="28" inputmode="numeric" oninput="calcTDEE()"></div>
+        <div class="tf"><label>Sex</label><select id="ts" onchange="calcTDEE()"><option value="">—</option><option value="male">Male</option><option value="female">Female</option></select></div>
+      </div>
+      <div class="tf" style="margin-bottom:.6rem"><label>Activity</label>
+        <select id="tact" onchange="calcTDEE()"><option value="">—</option><option value="1.2">Sedentary</option><option value="1.375">Light</option><option value="1.55">Moderate</option><option value="1.725">Very active</option><option value="1.9">Athlete</option></select>
+      </div>
+      <div class="tool-result" id="tdee-res">
+        <div class="tr-row">
+          <div class="tr-item"><div class="trn" id="t-m">—</div><div class="trl">Maintain</div></div>
+          <div class="tr-item"><div class="trn" style="color:#FF8C8C" id="t-l">—</div><div class="trl">Lose fat</div></div>
+          <div class="tr-item"><div class="trn" style="color:var(--lime)" id="t-g">—</div><div class="trl">Gain muscle</div></div>
+        </div>
+        <div id="prot-rec" style="margin-top:.6rem;font-size:.7rem;color:rgba(245,242,236,.5)"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- EXERCISES WITH IMAGES -->
+<section class="section dark">
+  <div class="s-eye light">Exercise library</div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:1.75rem">
+    <div><div class="s-title light" style="margin-bottom:.3rem">50+ exercises, every goal</div><p class="s-sub light" style="margin-bottom:0">Each with form cues, sets/reps, and the goals it serves best.</p></div>
+    <a href="/exercises" class="btn btn-lime btn-sm">Full library →</a>
+  </div>
+  <div class="ga-sm" id="ex-home"></div>
+  <div style="margin-top:1.25rem;display:flex;gap:.6rem;flex-wrap:wrap">
+    <a href="/exercises?goal=fat-loss" class="btn btn-outline-lime btn-sm">🔥 Fat loss</a>
+    <a href="/exercises?goal=muscle" class="btn btn-outline-lime btn-sm">💪 Muscle</a>
+    <a href="/exercises?goal=bodybuilding" class="btn btn-outline-lime btn-sm">🏆 Bodybuilding</a>
+    <a href="/exercises?goal=strength" class="btn btn-outline-lime btn-sm">⚡ Strength</a>
+    <a href="/exercises?goal=cardio" class="btn btn-outline-lime btn-sm">🏃 Cardio</a>
+  </div>
+</section>
+
+<!-- AD -->
+<div class="ad-slot">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3792288400696045" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+
+<!-- TIPS -->
+<section class="section white">
+  <div class="s-eye">Essential knowledge</div>
+  <div class="s-title">What actually moves the needle</div>
+  <p class="s-sub">The daily habits that separate people who transform from those who plateau for years.</p>
+  <div class="ga-sm">
+    <div class="tip-card"><div class="tip-icon">😴</div><div class="tip-body"><h4>Sleep 7–9 hours</h4><p>Growth hormone peaks during deep sleep. Under 6 hours reduces muscle synthesis by 18% and spikes hunger hormones.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">💧</div><div class="tip-body"><h4>Hydration is performance</h4><p>2% dehydration drops strength by 8%. Aim for 35ml per kg bodyweight daily, more on training days.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">📈</div><div class="tip-body"><h4>Progressive overload is the law</h4><p>Your muscles only grow when challenged more than last time. Add 2.5kg or 1 rep per week.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">🧘</div><div class="tip-body"><h4>Stress kills body composition</h4><p>Chronic cortisol breaks down muscle and stores belly fat. 10 min daily meditation reduces cortisol 15–20%.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">🍽️</div><div class="tip-body"><h4>Protein at every meal</h4><p>Spread protein across 3–5 meals. Body uses ~40g per sitting. Breakfast is the most missed protein opportunity.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">🏃</div><div class="tip-body"><h4>Walk 8,000–10,000 steps/day</h4><p>NEAT accounts for up to 50% of daily calorie burn. More steps = more fat burned without gym sessions.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">🔄</div><div class="tip-body"><h4>Deload every 4–6 weeks</h4><p>A planned week at 50% volume lets your nervous system recover. You come back measurably stronger.</p></div></div>
+    <div class="tip-card"><div class="tip-icon">📊</div><div class="tip-body"><h4>Track food for 2 weeks</h4><p>People underestimate intake by 20–40%. Two weeks of tracking permanently recalibrates portion instincts.</p></div></div>
+  </div>
+  <div style="text-align:center;margin-top:1.75rem">
+    <a href="/guides" class="btn btn-dark">All guides — sleep, hormones, supplements & more →</a>
+  </div>
+</section>
+
+<!-- AD before CTA -->
+
+
+<div class="cta-band">
+  <h2>Your transformation starts here</h2>
+  <p>Free science-backed plans, calculators, and guides — built around your body.</p>
+  <div class="cta-btns">
+    <a href="/diet" class="btn btn-dark">View all diet plans</a>
+    <a href="/exercises" class="btn btn-outline-dark">Browse exercises</a>
+    <a href="/guides" class="btn btn-dark">Read the guides</a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-brand">
+    <a href="/" class="nav-logo"><div class="nav-logo-icon">F</div><span class="nav-logo-text">Formly</span></a>
+    <p>Science-backed fitness for every body type. Personalised plans, expert content — completely free.</p>
+  </div>
+  <div class="footer-col"><h4>Workouts</h4><a href="/exercises">Exercise library</a><a href="/exercises?goal=fat-loss">Fat loss</a><a href="/exercises?goal=muscle">Muscle building</a><a href="/exercises?goal=cardio">Cardio</a><a href="/exercises?goal=core">Core</a></div>
+  <div class="footer-col"><h4>Nutrition</h4><a href="/diet">All diet plans</a><a href="/diet#fat-loss">Fat loss</a><a href="/diet#muscle-gain">Muscle gain</a><a href="/diet#keto">Keto</a><a href="/diet#vegan">Vegan</a></div>
+  <div class="footer-col"><h4>Guides</h4><a href="/guides">All guides</a><a href="/guides#sleep">Sleep</a><a href="/guides#hormones">Hormones</a><a href="/guides#supplements">Supplements</a><a href="/guides#beginners">Beginners</a></div>
+  <div class="footer-col"><h4>Company</h4><a href="/about">About us</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a></div>
+</footer>
+<div class="footer-btm">
+  <p>© 2026 Formly — Educational purposes only. Consult a healthcare professional before starting any programme.</p>
+  <div class="footer-btm-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a><a href="/contact">Contact</a></div>
+</div>
+
+<!-- PWA install banner -->
+<div class="install-banner" id="install-banner">
+  <p>📱 Add <span>Formly</span> to your home screen for quick access — works offline too!</p>
+  <div class="ib-btns">
+    <button class="ib-install" id="ib-install-btn">Install app</button>
+    <button class="ib-dismiss" onclick="dismissInstall()">Not now</button>
+  </div>
+</div>
+
+<script>
+// ── MOBILE MENU ──────────────────────────────────────────
+function toggleMenu(){
+  const h=document.getElementById('ham'),m=document.getElementById('mob-menu');
+  h.classList.toggle('open');m.classList.toggle('open');
+}
+document.addEventListener('click',e=>{
+  const h=document.getElementById('ham'),m=document.getElementById('mob-menu');
+  if(!h.contains(e.target)&&!m.contains(e.target)){h.classList.remove('open');m.classList.remove('open')}
+});
+
+// ── QUIZ DATA ────────────────────────────────────────────
+let qd={bt:null,goal:null,age:null,weight:null,height:null,sex:null,activity:null};
+
+function selBT(b,t){document.querySelectorAll('.bt-btn').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');qd.bt=t;document.getElementById('n1').disabled=false}
+function selG(b,g){document.querySelectorAll('.g-btn').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');qd.goal=g;document.getElementById('n3').disabled=false}
+function chk2(){
+  const ok=document.getElementById('qa').value&&document.getElementById('qw').value&&document.getElementById('qh').value&&document.getElementById('qs').value&&document.getElementById('qact').value;
+  document.getElementById('n2').disabled=!ok;
+  if(ok){qd.age=+document.getElementById('qa').value;qd.weight=+document.getElementById('qw').value;qd.height=+document.getElementById('qh').value;qd.sex=document.getElementById('qs').value;qd.activity=+document.getElementById('qact').value}
+}
+function goS(n){
+  document.querySelectorAll('.qstep').forEach(s=>s.classList.remove('active'));
+  document.getElementById('s'+n).classList.add('active');
+  for(let i=1;i<=3;i++)document.getElementById('d'+i).classList.toggle('on',i<=n);
+}
+
+// ── QUIZ RESULT → REDIRECT TO EXACT PAGE ────────────────
+function goResult(){
+  const w=qd.weight,h=qd.height,a=qd.age,s=qd.sex,act=qd.activity;
+  let bmr=s==='male'?10*w+6.25*h-5*a+5:10*w+6.25*h-5*a-161;
+  let tdee=Math.round(bmr*act);
+  // Calculate goal calories
+  const calMap={'fat-loss':Math.round(tdee*.8),'weight-loss':Math.round(tdee*.78),'muscle':Math.round(tdee*1.1),'recomp':tdee,'strength':Math.round(tdee*1.05),'performance':tdee};
+  const cal=calMap[qd.goal]||tdee;
+  const prot=Math.round(w*2);
+  // Map goal → exact diet page anchor
+  const dietAnchorMap={'fat-loss':'fat-loss','weight-loss':'weight-loss','muscle':'muscle-gain','recomp':'recomp','strength':'muscle-gain','performance':'weight-loss'};
+  // Map goal → exact exercise page filter
+  const exGoalMap={'fat-loss':'fat-loss','weight-loss':'weight-loss','muscle':'muscle','recomp':'muscle','strength':'strength','performance':'cardio'};
+  // Build result page URL with all params
+  const params=new URLSearchParams({
+    goal:qd.goal,bt:qd.bt,sex:s,weight:w,age:a,cal:cal,prot:prot,tdee:tdee,
+    dietAnchor:dietAnchorMap[qd.goal]||'fat-loss',
+    exGoal:exGoalMap[qd.goal]||'fat-loss'
+  });
+  // Redirect to results page
+  window.location.href='/result?'+params.toString();
+}
+
+// ── BMI CALCULATOR ───────────────────────────────────────
+function calcBMI(){
+  const w=+document.getElementById('bw').value,h=+document.getElementById('bh').value;
+  if(!w||!h)return;
+  const bmi=+(w/((h/100)**2)).toFixed(1);
+  document.getElementById('bmi-res').classList.add('show');
+  document.getElementById('bmi-v').textContent=bmi;
+  let cat,tip,col;
+  if(bmi<18.5){cat='Underweight';col='#3B7DD8';tip='Consider a structured calorie surplus with strength training to build lean mass.'}
+  else if(bmi<25){cat='Healthy weight ✓';col='#8CB82A';tip='Great range. Focus on body composition with balanced nutrition and regular training.'}
+  else if(bmi<30){cat='Overweight';col='#E88C30';tip='A 300–500 kcal daily deficit with resistance training will produce steady fat loss.'}
+  else{cat='Obese';col='#E84040';tip='Prioritise a sustainable deficit and low-impact exercise. Consult a doctor first.'}
+  document.getElementById('bmi-cat').style.color=col;
+  document.getElementById('bmi-cat').textContent=cat;
+  document.getElementById('bmi-tip').textContent=tip;
+}
+
+// ── TDEE CALCULATOR ──────────────────────────────────────
+function calcTDEE(){
+  const w=+document.getElementById('tw').value,h=+document.getElementById('th').value,a=+document.getElementById('ta').value,s=document.getElementById('ts').value,act=+document.getElementById('tact').value;
+  if(!w||!h||!a||!s||!act)return;
+  let bmr=s==='male'?10*w+6.25*h-5*a+5:10*w+6.25*h-5*a-161;
+  const tdee=Math.round(bmr*act);
+  document.getElementById('tdee-res').classList.add('show');
+  document.getElementById('t-m').textContent=tdee.toLocaleString();
+  document.getElementById('t-l').textContent=Math.round(tdee*.8).toLocaleString();
+  document.getElementById('t-g').textContent=Math.round(tdee*1.1).toLocaleString();
+  document.getElementById('prot-rec').textContent='Protein: '+Math.round(w*1.8)+'g–'+Math.round(w*2.2)+'g/day · Mifflin-St Jeor';
+}
+
+// ── EXERCISES WITH EMOJI ILLUSTRATIONS ──────────────────
+const exData=[
+  {icon:'🏋️',name:'Barbell back squat',emoji:'🦵',tags:['legs','compound'],desc:'King of all exercises — quads, glutes and core.',color:'#2D4A2D'},
+  {icon:'🔝',name:'Pull-ups',emoji:'💪',tags:['back','muscle'],desc:'Best lat-width movement. Creates the V-taper.',color:'#1A2E1A'},
+  {icon:'🔥',name:'Burpees',emoji:'🏃',tags:['fat loss','cardio'],desc:'Burns up to 10 cal/min. Full-body fat burner.',color:'#8B2020'},
+  {icon:'📦',name:'Bench press',emoji:'💪',tags:['chest','muscle'],desc:'Primary upper-body push. Chest, shoulders, triceps.',color:'#1A3A4A'},
+  {icon:'⚡',name:'Deadlift',emoji:'🏋️',tags:['strength','full body'],desc:'Works more muscle than any other lift.',color:'#2A1A4A'},
+  {icon:'🧘',name:'Plank',emoji:'🧘',tags:['core','stability'],desc:'Foundation of core strength. Spine protection.',color:'#1A4A2A'},
+  {icon:'🦵',name:'Bulgarian split squat',emoji:'🦵',tags:['legs','unilateral'],desc:'Single-leg power. Corrects imbalances.',color:'#4A2A1A'},
+  {icon:'🏃',name:'HIIT sprints',emoji:'⚡',tags:['cardio','fat loss'],desc:'Burns fat 24–48h post-workout. Time-efficient.',color:'#1A3A1A'},
+];
+document.getElementById('ex-home').innerHTML=exData.map(e=>`
+  <a href="/exercises?goal=${e.tags[1]||e.tags[0]}" class="ex-card">
+    <div class="ex-img-placeholder" style="background:${e.color}">
+      <span style="font-size:3.5rem">${e.emoji}</span>
+    </div>
+    <div class="ex-info">
+      <h4>${e.icon} ${e.name}</h4>
+      <p>${e.desc}</p>
+      <div class="ex-tags">${e.tags.map(t=>`<span class="badge g">${t}</span>`).join('')}</div>
+    </div>
+  </a>`).join('');
+
+// ── PWA ──────────────────────────────────────────────────
+let deferredPrompt;
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+window.addEventListener('beforeinstallprompt',e=>{
+  e.preventDefault();deferredPrompt=e;
+  if(!localStorage.getItem('pwa-dismissed')){
+    setTimeout(()=>document.getElementById('install-banner').classList.add('show'),3000);
+  }
+});
+document.getElementById('ib-install-btn').addEventListener('click',()=>{
+  document.getElementById('install-banner').classList.remove('show');
+  if(deferredPrompt){deferredPrompt.prompt();deferredPrompt.userChoice.then(()=>{deferredPrompt=null;})}
+});
+function dismissInstall(){
+  document.getElementById('install-banner').classList.remove('show');
+  localStorage.setItem('pwa-dismissed','1');
+}
+window.addEventListener('appinstalled',()=>document.getElementById('install-banner').classList.remove('show'));
+</script>
+<script>
+/* ── COOKIE CONSENT LOGIC ─────────────────────────────── */
+(function(){
+  var consent = localStorage.getItem('cookie-consent');
+  if(!consent){
+    setTimeout(function(){
+      var b = document.getElementById('cookie-banner');
+      if(b) b.classList.add('show');
+    }, 800);
+  } else if(consent === 'declined') {
+    // Disable GA if declined
+    window['ga-disable-G-1EMNHK4YX2'] = true;
+  }
+})();
+function acceptCookies(){
+  localStorage.setItem('cookie-consent','accepted');
+  document.getElementById('cookie-banner').classList.remove('show');
+  typeof gtag !== 'undefined' && gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted'});
+}
+function declineCookies(){
+  localStorage.setItem('cookie-consent','declined');
+  document.getElementById('cookie-banner').classList.remove('show');
+  window['ga-disable-G-1EMNHK4YX2'] = true;
+  typeof gtag !== 'undefined' && gtag('consent','update',{ad_storage:'denied',analytics_storage:'denied'});
+}
+</script>
 </body>
 </html>
