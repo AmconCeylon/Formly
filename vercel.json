@@ -35,42 +35,6 @@
   ],
   "rewrites": [
     {
-      "source": "/diet",
-      "destination": "/diet.html"
-    },
-    {
-      "source": "/exercises",
-      "destination": "/exercises.html"
-    },
-    {
-      "source": "/guides",
-      "destination": "/guides.html"
-    },
-    {
-      "source": "/about",
-      "destination": "/about.html"
-    },
-    {
-      "source": "/contact",
-      "destination": "/contact.html"
-    },
-    {
-      "source": "/privacy",
-      "destination": "/privacy.html"
-    },
-    {
-      "source": "/terms",
-      "destination": "/terms.html"
-    },
-    {
-      "source": "/disclaimer",
-      "destination": "/disclaimer.html"
-    },
-    {
-      "source": "/result",
-      "destination": "/result.html"
-    },
-    {
       "source": "/blog",
       "destination": "/blog.html"
     },
