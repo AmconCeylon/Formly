@@ -1,0 +1,126 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/diet",
+      "destination": "/diet.html"
+    },
+    {
+      "source": "/exercises",
+      "destination": "/exercises.html"
+    },
+    {
+      "source": "/guides",
+      "destination": "/guides.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/disclaimer",
+      "destination": "/disclaimer.html"
+    },
+    {
+      "source": "/result",
+      "destination": "/result.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/blog/how-to-lose-belly-fat",
+      "destination": "/blog-how-to-lose-belly-fat.html"
+    },
+    {
+      "source": "/blog/calorie-deficit-guide",
+      "destination": "/blog-calorie-deficit-guide.html"
+    },
+    {
+      "source": "/blog/how-much-protein-do-you-need",
+      "destination": "/blog-how-much-protein-do-you-need.html"
+    },
+    {
+      "source": "/blog/hiit-vs-steady-state-cardio",
+      "destination": "/blog-hiit-vs-steady-state-cardio.html"
+    },
+    {
+      "source": "/blog/progressive-overload-guide",
+      "destination": "/blog-progressive-overload-guide.html"
+    },
+    {
+      "source": "/blog/muscle-building-mistakes",
+      "destination": "/blog-muscle-building-mistakes.html"
+    },
+    {
+      "source": "/blog/best-foods-for-fat-loss",
+      "destination": "/blog-best-foods-for-fat-loss.html"
+    },
+    {
+      "source": "/blog/intermittent-fasting-beginners",
+      "destination": "/blog-intermittent-fasting-beginners.html"
+    },
+    {
+      "source": "/blog/best-exercises-for-muscle",
+      "destination": "/blog-best-exercises-for-muscle.html"
+    },
+    {
+      "source": "/blog/sleep-muscle-recovery-guide",
+      "destination": "/blog-sleep-muscle-recovery-guide.html"
+    },
+    {
+      "source": "/blog/keto-diet-complete-guide",
+      "destination": "/blog-keto-diet-complete-guide.html"
+    },
+    {
+      "source": "/blog/body-types-ectomorph-mesomorph-endomorph",
+      "destination": "/blog-body-types-ectomorph-mesomorph-endomorph.html"
+    }
+  ]
+}

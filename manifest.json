@@ -1,0 +1,22 @@
+{
+  "name": "Formly — Personalised Fitness & Diet",
+  "short_name": "Formly",
+  "description": "Science-backed personalised fitness and diet plans — free, no sign-up needed.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1A2E1A",
+  "theme_color": "#1A2E1A",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    { "src": "/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Diet Plans", "url": "/diet", "description": "Browse all diet plans" },
+    { "name": "Exercises", "url": "/exercises", "description": "Exercise library" },
+    { "name": "Get My Plan", "url": "/#quiz", "description": "Take the body quiz" }
+  ]
+}

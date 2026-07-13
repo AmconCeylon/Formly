@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Browse 50+ exercises for fat loss, muscle building, strength and cardio — each with form cues, sets, reps and weekly programme. Free, no sign-up needed.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Exercise Library — 50+ Workouts for Every Goal | Formly">
+<meta property="og:description" content="Browse 50+ exercises for fat loss, muscle building, strength and cardio — each with form cues, sets, reps and weekly programme. Free, no sign-up needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://formly.live/exercises">
+<meta property="og:site_name" content="Formly">
+<meta property="og:image" content="https://formly.live/icon-512.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Exercise Library — 50+ Workouts for Every Goal | Formly">
+<meta name="twitter:description" content="Browse 50+ exercises for fat loss, muscle building, strength and cardio — each with form cues, sets, reps and weekly programme. Free, no sign-up needed.">
+<link rel="canonical" href="https://formly.live/exercises"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exercise Library — 50+ Workouts for Every Goal | Formly</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#1A2E1A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Formly">
+<link rel="apple-touch-icon" href="icon-192.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:#1A2E1A;--forest-mid:#2D4A2D;--forest-light:#3D6B3D;
+  --lime:#A8D835;--lime-dark:#8CB82A;--lime-pale:#EEF7CC;
+  --cream:#F5F2EC;--stone:#C4B99A;--stone-light:#EAE5D8;--stone-mid:#D4C9B4;
+  --white:#FFFFFF;--text-dark:#111810;--text-mid:#4A5A4A;--text-light:#7A8A7A;
+  --red:#E84040;--red-pale:rgba(232,64,64,.1);
+  --blue:#3B7DD8;--blue-pale:rgba(59,125,216,.12);
+  --orange:#E88C30;--orange-pale:rgba(232,140,48,.12);
+  --purple:#7B5EA7;--purple-pale:rgba(123,94,167,.12);
+  --teal:#2A8A7A;--teal-pale:rgba(42,138,122,.12);
+  --r:12px;--rl:20px;
+}
+html{scroll-behavior:smooth}
+body{max-width:100%;overflow-x:hidden;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding-top:env(safe-area-inset-top,0);background:rgba(26,46,26,0.97);backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:66px;border-bottom:1px solid rgba(168,216,53,0.12)}
+.nav-logo{display:flex;align-items:center;gap:.55rem;text-decoration:none}
+.nav-logo-icon{width:34px;height:34px;background:var(--lime);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:'Syne','Arial Black',Impact,sans-serif;font-weight:800;font-size:1.05rem;color:var(--forest);flex-shrink:0}
+.nav-logo-text{font-family:'Syne','Arial Black',Impact,sans-serif;font-weight:800;font-size:1.35rem;color:var(--cream);letter-spacing:-.4px}
+
+.nav-links{display:flex;gap:1.6rem;list-style:none}
+.nav-links a{color:rgba(245,242,236,.7);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .2s;white-space:nowrap}
+.nav-links a:hover,.nav-links a.active{color:var(--lime)}
+.nav-cta{background:var(--lime);color:var(--forest);font-weight:700;font-size:.85rem;padding:.5rem 1.25rem;border-radius:50px;text-decoration:none;transition:all .15s;white-space:nowrap}
+.nav-cta:hover{background:var(--lime-dark);transform:translateY(-1px)}
+
+/* PAGE HERO */
+.page-hero{background:var(--forest);padding:100px 5% 60px;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;top:-80px;right:-100px;width:min(480px,70vw);height:min(480px,70vw);border-radius:50%;background:rgba(168,216,53,.05);pointer-events:none}
+.hero-eyebrow{display:inline-block;background:rgba(168,216,53,.15);color:var(--lime);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.3rem .85rem;border-radius:50px;margin-bottom:1.25rem;border:1px solid rgba(168,216,53,.3)}
+.page-hero h1{font-family:'Syne','Arial Black',Impact,sans-serif;font-weight:800;font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.06;letter-spacing:-1.2px;color:var(--cream);margin-bottom:1rem}
+.page-hero h1 em{color:var(--lime);font-style:normal}
+.page-hero p.hero-lead{font-size:1rem;color:rgba(245,242,236,.65);line-height:1.75;max-width:560px;margin-bottom:1.75rem}
+.jump-nav{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.5rem}
+.jump-nav a{padding:.38rem .95rem;border:1.5px solid rgba(255,255,255,.18);border-radius:50px;font-size:.78rem;font-weight:600;color:rgba(245,242,236,.72);text-decoration:none;transition:all .15s;white-space:nowrap}
+.jump-nav a:hover{background:var(--lime);border-color:var(--lime);color:var(--forest)}
+
+/* SECTIONS */
+.section{padding:70px 5%}
+.section.dark{background:var(--forest)}
+.section.white{background:var(--white)}
+.section.stone{background:var(--stone-light)}
+.s-eye{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-dark);margin-bottom:.55rem}
+.s-eye.light{color:var(--lime)}
+.s-title{font-family:'Syne','Arial Black',Impact,sans-serif;font-size:clamp(1.75rem,3vw,2.5rem);font-weight:800;letter-spacing:-.6px;color:var(--forest);line-height:1.1;margin-bottom:.8rem}
+.s-title.light{color:var(--cream)}
+.s-sub{font-size:.95rem;color:var(--text-mid);line-height:1.78;max-width:560px;margin-bottom:2.25rem}
+.s-sub.light{color:rgba(245,242,236,.6)}
+
+/* CARDS */
+.card{background:var(--white);border-radius:var(--rl);border:1px solid var(--stone-light);padding:1.5rem;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.card.dark-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.card.dark-card:hover{border-color:var(--lime)}
+
+/* BADGE */
+.badge{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .62rem;border-radius:50px}
+.badge.g{background:rgba(168,216,53,.2);color:var(--lime-dark)}
+.badge.r{background:var(--red-pale);color:#c43030}
+.badge.b{background:var(--blue-pale);color:#2a62b8}
+.badge.o{background:var(--orange-pale);color:#b06018}
+.badge.p{background:var(--purple-pale);color:#5a3a90}
+.badge.lime{background:var(--lime);color:var(--forest)}
+.badge.dark{background:var(--forest);color:var(--cream)}
+
+/* GRIDS */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.ga{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.25rem}
+.ga-sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+
+/* BUTTONS */
+.btn{display:inline-block;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:700;font-size:.88rem;padding:.7rem 1.65rem;border-radius:50px;border:none;cursor:pointer;transition:all .15s;text-decoration:none;white-space:nowrap}
+.btn-lime{background:var(--lime);color:var(--forest)}
+.btn-lime:hover{background:var(--lime-dark);transform:translateY(-1px)}
+.btn-dark{background:var(--forest);color:var(--cream)}
+.btn-dark:hover{background:var(--forest-mid)}
+.btn-outline-lime{background:transparent;border:2px solid var(--lime);color:var(--lime)}
+.btn-outline-lime:hover{background:var(--lime);color:var(--forest)}
+.btn-outline-dark{background:transparent;border:2px solid var(--forest);color:var(--forest)}
+.btn-outline-dark:hover{background:var(--forest);color:var(--cream)}
+.btn-sm{font-size:.78rem;padding:.48rem 1rem}
+
+/* TABS */
+.tab-bar{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.75rem;border-bottom:2px solid var(--stone-light);padding-bottom:0}
+.tab-btn{padding:.5rem 1rem;border:none;background:none;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.84rem;font-weight:600;color:var(--text-light);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .15s;white-space:nowrap}
+.tab-btn.active{color:var(--lime-dark);border-bottom-color:var(--lime-dark)}
+.tab-pane{display:none}
+.tab-pane.active{display:block;animation:fadeIn .22s ease}
+
+/* MACRO STRIP */
+.macro-strip{display:flex;height:9px;border-radius:5px;overflow:hidden;margin:.45rem 0}
+.ms-p{background:var(--lime)}
+.ms-c{background:var(--forest)}
+.ms-f{background:var(--stone)}
+
+/* TABLE */
+.t-wrap{overflow-x:auto}
+.pro-table{width:100%;border-collapse:collapse;font-size:.84rem;min-width:600px}
+.pro-table th{background:var(--forest);color:var(--cream);padding:.75rem 1rem;text-align:left;font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.pro-table td{padding:.68rem 1rem;border-bottom:1px solid var(--stone-light);color:var(--text-mid);vertical-align:top}
+.pro-table tr:hover td{background:rgba(168,216,53,.04)}
+.pro-table td:first-child{color:var(--forest);font-weight:600}
+
+/* ACCORDION */
+.acc-item{border-bottom:1px solid var(--stone-light)}
+.acc-hdr{width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:1rem 0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:.93rem;font-weight:600;color:var(--forest);cursor:pointer;text-align:left;gap:1rem}
+.acc-hdr::after{content:'+';font-size:1.25rem;color:var(--lime-dark);transition:transform .2s;flex-shrink:0}
+.acc-hdr.open::after{transform:rotate(45deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.acc-body.open{max-height:1000px}
+.acc-inner{padding:.15rem 0 1rem;font-size:.86rem;color:var(--text-mid);line-height:1.78}
+
+/* DISCLAIMER */
+.disclaimer{background:rgba(232,140,48,.07);border-left:3px solid var(--orange);border-radius:0 var(--r) var(--r) 0;padding:.88rem 1.1rem;font-size:.79rem;color:var(--text-mid);line-height:1.68;margin-top:1.75rem}
+.disclaimer strong{color:var(--forest)}
+
+/* AD SLOT */
+.ad-slot{background:rgba(0,0,0,.03);border:1px dashed var(--stone-mid);border-radius:var(--r);padding:1rem;text-align:center;overflow:hidden;margin:1.5rem 0}
+.ad-slot-banner{min-height:90px}
+.ad-slot-rect{min-height:250px}
+.ad-slot-inline{min-height:100px}
+
+/* CTA BAND */
+.cta-band{background:var(--lime);padding:65px 5%;text-align:center}
+.cta-band h2{font-family:'Syne','Arial Black',Impact,sans-serif;font-size:clamp(1.8rem,3.5vw,2.9rem);font-weight:800;color:var(--forest);letter-spacing:-.8px;margin-bottom:.85rem}
+.cta-band p{font-size:.97rem;color:rgba(26,46,26,.65);margin-bottom:1.9rem}
+.cta-btns{display:flex;gap:.85rem;justify-content:center;flex-wrap:wrap}
+
+/* FOOTER */
+footer{background:#0B160B;padding:3.5rem 5% 2rem;display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr;gap:2rem}
+.footer-brand p{font-size:.8rem;color:rgba(245,242,236,.38);margin-top:.75rem;line-height:1.65}
+.footer-col h4{font-size:.7rem;font-weight:700;color:rgba(245,242,236,.38);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.85rem}
+.footer-col a{display:block;font-size:.82rem;color:rgba(245,242,236,.42);text-decoration:none;margin-bottom:.52rem;transition:color .15s}
+.footer-col a:hover{color:var(--lime)}
+.footer-btm{background:#0B160B;padding:.85rem 5%;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.footer-btm p{font-size:.74rem;color:rgba(245,242,236,.22)}
+.footer-btm-links{display:flex;gap:1.2rem}
+.footer-btm-links a{font-size:.74rem;color:rgba(245,242,236,.3);text-decoration:none;transition:color .15s}
+.footer-btm-links a:hover{color:var(--lime)}
+
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:960px){.g4{grid-template-columns:1fr 1fr}footer{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:640px){.g2,.g3,.g4{grid-template-columns:1fr}.nav-links{display:none}footer{grid-template-columns:1fr 1fr}.page-hero{padding:85px 5% 45px}}
+@media(max-width:480px){footer{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;flex-shrink:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--cream);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-menu{display:none;position:fixed;top:60px;left:0;right:0;background:rgba(26,46,26,.98);z-index:199;padding:1.25rem 5%}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;color:rgba(245,242,236,.8);text-decoration:none;font-size:1rem;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.mobile-menu a:last-child{border-bottom:none}
+@media(max-width:640px){.nav-links{display:none}.hamburger{display:flex}.nav-cta{display:none}}
+@media(max-width:640px){.nav-links{display:none}.hamburger{display:flex}}
+
+@media(display-mode:standalone){
+  nav{padding-top:env(safe-area-inset-top,44px)}
+  body{padding-top:0}
+  .hero-home,.page-hero,.result-hero,.about-hero{padding-top:calc(env(safe-area-inset-top,44px) + 80px) !important}
+}
+@supports(-webkit-touch-callout:none){
+  @media(display-mode:standalone){
+    nav{padding-top:44px;height:auto;min-height:60px;padding-bottom:0}
+  }
+}
+
+/* ── COOKIE CONSENT BANNER ──────────────────────────────── */
+#cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:400;background:#111810;border-top:2px solid rgba(168,216,53,.3);padding:1.1rem 5%;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;transform:translateY(100%);transition:transform .4s ease;box-shadow:0 -4px 30px rgba(0,0,0,.5)}
+#cookie-banner.show{transform:translateY(0)}
+.cb-text{flex:1;min-width:200px}
+.cb-text p{font-size:.82rem;color:rgba(245,242,236,.8);line-height:1.6;margin:0}
+.cb-text a{color:var(--lime);text-decoration:underline}
+.cb-btns{display:flex;gap:.6rem;flex-shrink:0;flex-wrap:wrap}
+.cb-accept{background:var(--lime);color:var(--forest);border:none;font-family:inherit;font-weight:700;font-size:.82rem;padding:.55rem 1.25rem;border-radius:50px;cursor:pointer;transition:all .15s;-webkit-tap-highlight-color:transparent}
+.cb-accept:hover{background:var(--lime-dark)}
+.cb-decline{background:none;border:1px solid rgba(255,255,255,.2);color:rgba(245,242,236,.6);font-family:inherit;font-size:.78rem;padding:.52rem .95rem;border-radius:50px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cb-settings{background:none;border:none;color:rgba(245,242,236,.4);font-family:inherit;font-size:.75rem;padding:.52rem .7rem;cursor:pointer;text-decoration:underline}
+@media(max-width:480px){#cookie-banner{padding:.9rem 4%}.cb-btns{width:100%}.cb-accept,.cb-decline{flex:1;text-align:center}}
+
+</style>
+
+<!-- Google consent mode default (deny until user chooses) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{
+  ad_storage: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+// Restore if previously accepted
+if(localStorage.getItem('cookie-consent') === 'accepted'){
+  gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted'});
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EMNHK4YX2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-1EMNHK4YX2");</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3792288400696045" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-3792288400696045">
+<style>
+.goal-filter-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.5rem}
+.gf-btn{padding:.42rem .95rem;border:1.5px solid rgba(255,255,255,.2);border-radius:50px;font-size:.8rem;font-weight:600;color:rgba(245,242,236,.72);cursor:pointer;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:rgba(255,255,255,.06);transition:all .15s}
+.gf-btn:hover,.gf-btn.active{background:var(--lime);border-color:var(--lime);color:var(--forest)}
+
+/* GOAL SECTION */
+.goal-section{padding:60px 5%;border-bottom:2px solid var(--stone-light)}
+.goal-section:last-of-type{border-bottom:none}
+.gs-hdr{border-left:4px solid var(--lime);padding:.9rem 1.1rem;border-radius:0 var(--r) var(--r) 0;margin-bottom:1.5rem;display:flex;gap:.85rem;align-items:flex-start}
+.gs-hdr.fl{border-left-color:var(--red);background:var(--red-pale)}
+.gs-hdr.mb{border-left-color:var(--lime-dark);background:rgba(168,216,53,.07)}
+.gs-hdr.bb{border-left-color:var(--purple);background:var(--purple-pale)}
+.gs-hdr.str{border-left-color:var(--orange);background:var(--orange-pale)}
+.gs-hdr.cd{border-left-color:var(--blue);background:var(--blue-pale)}
+.gs-hdr.co{border-left-color:var(--teal);background:var(--teal-pale)}
+.gs-hdr.wl{border-left-color:#3B7DD8;background:var(--blue-pale)}
+.gs-icon{font-size:1.7rem;flex-shrink:0}
+.gs-hdr h2{font-family:'Syne','Arial Black',Impact,sans-serif;font-size:1.25rem;font-weight:800;color:var(--forest);margin-bottom:.22rem}
+.gs-hdr p{font-size:.8rem;color:var(--text-mid);line-height:1.62;max-width:600px}
+
+/* EXERCISE CARD */
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.ex-card{background:var(--white);border-radius:var(--rl);border:1px solid var(--stone-light);overflow:hidden;transition:all .2s}
+.ex-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.08)}
+.ec-header{padding:1.2rem 1.25rem 1rem;border-bottom:1px solid var(--stone-light);display:flex;gap:.8rem;align-items:flex-start}
+.ec-icon{font-size:1.8rem;width:50px;height:50px;background:var(--forest);border-radius:var(--r);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ec-titles h3{font-family:'Syne','Arial Black',Impact,sans-serif;font-size:.97rem;font-weight:800;color:var(--forest);margin-bottom:.2rem}
+.ec-titles p{font-size:.77rem;color:var(--text-light);line-height:1.45}
+.ec-body{padding:1rem 1.25rem}
+.ec-targets{display:flex;gap:.32rem;flex-wrap:wrap;margin-bottom:.8rem}
+.mtag{font-size:.66rem;font-weight:700;padding:.17rem .52rem;border-radius:4px;background:var(--lime-pale);color:var(--lime-dark)}
+.jtag{font-size:.66rem;font-weight:700;padding:.17rem .52rem;border-radius:4px;background:var(--blue-pale);color:var(--blue)}
+.sets-tbl{width:100%;border-collapse:collapse;margin-bottom:.8rem;font-size:.78rem}
+.sets-tbl th{background:var(--cream);color:var(--text-mid);padding:.38rem .62rem;text-align:left;font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.sets-tbl td{padding:.38rem .62rem;border-bottom:1px solid var(--stone-light);color:var(--text-mid)}
+.sets-tbl td:first-child{color:var(--forest);font-weight:600}
+.cues{margin-bottom:.8rem}
+.cue{display:flex;align-items:flex-start;gap:.45rem;padding:.28rem 0;font-size:.78rem;color:var(--text-mid);line-height:1.5}
+.cue::before{content:'→';color:var(--lime-dark);font-weight:700;flex-shrink:0;margin-top:1px}
+.ec-goals{display:flex;gap:.3rem;flex-wrap:wrap;padding:.9rem 1.25rem;border-top:1px solid var(--stone-light);background:var(--cream)}
+.ec-common-mistakes{background:var(--red-pale);border-radius:8px;padding:.65rem .85rem;font-size:.76rem;color:var(--text-mid);margin-bottom:.75rem;line-height:1.55}
+.ec-common-mistakes strong{color:var(--red)}
+
+/* MUSCLE MAP */
+.muscle-map{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.mm-card{background:var(--white);border:1px solid var(--stone-light);border-radius:var(--r);padding:1.1rem}
+.mm-card h4{font-family:'Syne','Arial Black',Impact,sans-serif;font-size:.88rem;font-weight:800;color:var(--forest);margin-bottom:.75rem;padding-bottom:.45rem;border-bottom:1px solid var(--stone-light)}
+.mm-row{display:flex;align-items:center;justify-content:space-between;padding:.25rem 0;font-size:.78rem;border-bottom:1px solid var(--stone-light)}
+.mm-row:last-child{border-bottom:none}
+.mm-row span{color:var(--text-mid)}
+.mm-bar-bg{width:80px;height:5px;background:var(--stone-light);border-radius:3px;overflow:hidden}
+.mm-bar{height:100%;border-radius:3px;background:var(--lime-dark)}
+
+/* PROGRAMS */
+.prog-card{background:var(--forest);border-radius:var(--rl);padding:1.75rem;color:var(--cream)}
+.prog-card h3{font-family:'Syne','Arial Black',Impact,sans-serif;font-size:1.15rem;font-weight:800;color:var(--cream);margin-bottom:.3rem}
+.prog-card>p{font-size:.8rem;color:rgba(245,242,236,.58);margin-bottom:1.35rem}
+.prog-days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:1.2rem}
+.pd{text-align:center;padding:.28rem 0;border-radius:5px;font-size:.63rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.pd.on{background:var(--lime);color:var(--forest)}
+.pd.off{background:rgba(255,255,255,.07);color:rgba(245,242,236,.3)}
+.pd.rest{background:rgba(196,185,154,.2);color:var(--stone)}
+.prog-exs{display:grid;gap:.42rem}
+.pe{display:flex;align-items:center;justify-content:space-between;padding:.55rem .85rem;background:rgba(255,255,255,.05);border-radius:7px;border:1px solid rgba(255,255,255,.07)}
+.pe-name{font-size:.83rem;font-weight:600;color:var(--cream)}
+.pe-sets{font-size:.73rem;color:rgba(245,242,236,.47)}
+.pe-tag{font-size:.67rem;background:rgba(168,216,53,.15);color:var(--lime);padding:.13rem .48rem;border-radius:4px;font-weight:600}
+
+@media(max-width:640px){.ex-grid{grid-template-columns:1fr}.muscle-map{grid-template-columns:1fr 1fr}}
+</style>
+<meta name="google-adsense-account" content="ca-pub-3792288400696045">
+<!-- Google consent mode default (deny until user chooses) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{
+  ad_storage: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+// Restore if previously accepted
+if(localStorage.getItem('cookie-consent') === 'accepted'){
+  gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted'});
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EMNHK4YX2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EMNHK4YX2');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3792288400696045" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CollectionPage",
+  "name":"Exercise Library — Formly",
+  "description":"50+ exercises for fat loss, muscle building, strength and cardio with form guides.",
+  "url":"https://formly.live/exercises",
+  "publisher":{"@type":"Organization","name":"Formly","url":"https://formly.live"}
+}
+</script>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo">
+    <div class="nav-logo-icon">F</div>
+    <span class="nav-logo-text">Formly</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="/exercises">Exercises</a></li>
+    <li><a href="/diet">Diet Plans</a></li>
+    <li><a href="/guides">Guides</a></li>
+    <li><a href="/blog">Blog</a></li>
+    <li><a href="/about">About</a></li>
+  </ul>
+  <a href="/#quiz" class="nav-cta">Get My Plan</a>
+</nav>
+<div class="mobile-menu" id="mob-menu">
+  <a href="/">Home</a>
+  <a href="/exercises">Exercises</a>
+  <a href="/diet">Diet Plans</a>
+  <a href="/guides">Guides</a>
+  <a href="/blog">Blog</a>
+  <a href="/about">About</a>
+  <a href="/contact">Contact</a>
+</div>
+
+<div class="page-hero">
+  <div class="hero-eyebrow">Pro exercise library</div>
+  <h1>50+ exercises,<br><em>every goal perfected</em></h1>
+  <p class="hero-lead">From fat-burning HIIT to bodybuilding isolation movements — every exercise with full form breakdowns, optimal sets & reps for each goal, muscle targets, common mistakes, and which goals it serves best. Filter by goal below.</p>
+  <div class="goal-filter-row" id="goal-filters">
+    <button class="gf-btn active" onclick="filterAll(this)">All exercises</button>
+    <button class="gf-btn" onclick="filterGoal(this,'fat-loss')">🔥 Fat loss</button>
+    <button class="gf-btn" onclick="filterGoal(this,'weight-loss')">⚖️ Weight loss</button>
+    <button class="gf-btn" onclick="filterGoal(this,'muscle')">💪 Muscle building</button>
+    <button class="gf-btn" onclick="filterGoal(this,'bodybuilding')">🏆 Bodybuilding</button>
+    <button class="gf-btn" onclick="filterGoal(this,'strength')">⚡ Strength</button>
+    <button class="gf-btn" onclick="filterGoal(this,'cardio')">🏃 Cardio</button>
+    <button class="gf-btn" onclick="filterGoal(this,'core')">🧘 Core & stability</button>
+  </div>
+</div>
+
+<div id="all-sections">
+<!-- FAT LOSS -->
+<div class="goal-section" id="sec-fat-loss" style="background:var(--white)">
+  <div class="gs-hdr fl"><div class="gs-icon">🔥</div><div><h2>Fat loss exercises</h2><p>High-intensity, high-calorie-burn movements that maximise fat burning while preserving muscle mass. Combine with a caloric deficit. Aim for heart rate at 70–85% max HR and minimal rest between sets (30–45 sec) for fat loss training.</p></div></div>
+  <div class="ex-grid" id="ex-fat-loss"></div>
+</div>
+<!-- WEIGHT LOSS -->
+<div class="goal-section" id="sec-weight-loss" style="background:var(--stone-light)">
+  <div class="gs-hdr wl"><div class="gs-icon">⚖️</div><div><h2>Weight loss exercises</h2><p>Sustainable, lower-impact movements ideal for people new to exercise or returning after injury. Focus on consistency and building habits rather than intensity. These exercises build fitness, burn calories, and are easy on joints.</p></div></div>
+  <div class="ex-grid" id="ex-weight-loss"></div>
+</div>
+<!-- MUSCLE BUILDING -->
+<div class="goal-section" id="sec-muscle" style="background:var(--white)">
+  <div class="gs-hdr mb"><div class="gs-icon">💪</div><div><h2>Muscle building exercises</h2><p>Compound and isolation movements optimised for hypertrophy (muscle growth). Work in the 8–12 rep hypertrophy range with controlled tempo (3 sec eccentric). Rest 60–90 seconds between sets. Focus on progressive overload — the single most important variable for muscle growth.</p></div></div>
+  <div class="ex-grid" id="ex-muscle"></div>
+</div>
+<!-- BODYBUILDING -->
+<div class="goal-section" id="sec-bodybuilding" style="background:var(--stone-light)">
+  <div class="gs-hdr bb"><div class="gs-icon">🏆</div><div><h2>Bodybuilding & aesthetics exercises</h2><p>Isolation movements and advanced techniques (drop sets, supersets, cable variations, mind-muscle connection) used to sculpt and define specific muscle groups. Best used after mastering compound movements. The detail work that creates the aesthetic physique.</p></div></div>
+  <div class="ex-grid" id="ex-bodybuilding"></div>
+</div>
+<!-- STRENGTH -->
+<div class="goal-section" id="sec-strength" style="background:var(--white)">
+  <div class="gs-hdr str"><div class="gs-icon">⚡</div><div><h2>Strength & powerlifting exercises</h2><p>The big lifts that build raw strength and neuromuscular efficiency. Work in the 1–5 rep range with maximum weight and full rest (2–4 minutes). These movements transfer to everything else in the gym and in everyday life. Technique is everything at heavy weights.</p></div></div>
+  <div class="ex-grid" id="ex-strength"></div>
+</div>
+<!-- CARDIO -->
+<div class="goal-section" id="sec-cardio" style="background:var(--stone-light)">
+  <div class="gs-hdr cd"><div class="gs-icon">🏃</div><div><h2>Cardio & conditioning</h2><p>Cardiovascular exercise for fat burning, heart health, and metabolic conditioning. Choose based on your goal: HIIT for fat loss and time efficiency, LISS (low-intensity steady-state) for recovery and beginners, sport-specific conditioning for performance.</p></div></div>
+  <div class="ex-grid" id="ex-cardio"></div>
+</div>
+<!-- CORE -->
+<div class="goal-section" id="sec-core" style="background:var(--white)">
+  <div class="gs-hdr co"><div class="gs-icon">🧘</div><div><h2>Core & stability exercises</h2><p>A strong core protects the spine, improves performance in every other lift, and creates the visible midsection revealed when body fat is low. Train with a mix of anti-rotation, anti-extension, and rotation movements — not just crunches.</p></div></div>
+  <div class="ex-grid" id="ex-core"></div>
+</div>
+</div>
+
+<!-- MUSCLE MAP -->
+<section class="section stone">
+  <div class="s-eye">Reference</div>
+  <div class="s-title">Muscle priority by goal</div>
+  <p class="s-sub">Where to focus your training energy depending on your primary goal.</p>
+  <div class="muscle-map">
+    <div class="mm-card"><h4>🔥 Fat loss priority</h4><div class="mm-row"><span>Legs (biggest burn)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:98%"></div></div></div><div class="mm-row"><span>Back (large muscle)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:88%"></div></div></div><div class="mm-row"><span>Chest (compound push)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:75%"></div></div></div><div class="mm-row"><span>Shoulders</span><div class="mm-bar-bg"><div class="mm-bar" style="width:60%"></div></div></div><div class="mm-row"><span>Arms</span><div class="mm-bar-bg"><div class="mm-bar" style="width:35%"></div></div></div></div>
+    <div class="mm-card"><h4>💪 Muscle building priority</h4><div class="mm-row"><span>Back (width & thickness)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:95%"></div></div></div><div class="mm-row"><span>Chest (size)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:90%"></div></div></div><div class="mm-row"><span>Legs (mass)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:90%"></div></div></div><div class="mm-row"><span>Shoulders (width)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:80%"></div></div></div><div class="mm-row"><span>Arms</span><div class="mm-bar-bg"><div class="mm-bar" style="width:75%"></div></div></div></div>
+    <div class="mm-card"><h4>🏆 Bodybuilding priority</h4><div class="mm-row"><span>Side delts (capped look)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:98%"></div></div></div><div class="mm-row"><span>Lats (V-taper)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:92%"></div></div></div><div class="mm-row"><span>Arms (definition)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:90%"></div></div></div><div class="mm-row"><span>Glutes (shape)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:85%"></div></div></div><div class="mm-row"><span>Abs (visible)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:85%"></div></div></div></div>
+    <div class="mm-card"><h4>⚡ Strength priority</h4><div class="mm-row"><span>Posterior chain</span><div class="mm-bar-bg"><div class="mm-bar" style="width:100%"></div></div></div><div class="mm-row"><span>Quads (squat)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:95%"></div></div></div><div class="mm-row"><span>Chest (bench)</span><div class="mm-bar-bg"><div class="mm-bar" style="width:90%"></div></div></div><div class="mm-row"><span>Core stability</span><div class="mm-bar-bg"><div class="mm-bar" style="width:88%"></div></div></div><div class="mm-row"><span>Grip & forearms</span><div class="mm-bar-bg"><div class="mm-bar" style="width:72%"></div></div></div></div>
+  </div>
+</section><div style="text-align:center;padding:.75rem 5%;background:rgba(0,0,0,.03);border-top:1px solid var(--stone-light);border-bottom:1px solid var(--stone-light);margin:1.5rem 0">
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3792288400696045" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div></section>
+<div style="text-align:center;padding:.75rem 5%;background:rgba(0,0,0,.03);border-top:1px solid var(--stone-light);border-bottom:1px solid var(--stone-light);margin:1.5rem 0">
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3792288400696045" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+
+<!-- PROGRAMS -->
+<section class="section dark">
+  <div class="s-eye light">Complete programmes</div>
+  <div class="s-title light">Ready-made weekly programmes</div>
+  <p class="s-sub light" style="margin-bottom:2rem">Full week-by-week schedules combining the exercises above into structured, progressive programmes.</p>
+  <div class="ga" id="programs"></div>
+</section>
+
+<div style="text-align:center;padding:1.5rem 5%">
+<ins class="adsbygoogle" style="display:inline-block;width:336px;height:280px" data-ad-client="ca-pub-3792288400696045" data-ad-slot="auto"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+<div class="cta-band">
+  <h2>Pair your training with the right diet</h2>
+  <p>Every exercise programme works 10× better with the right nutrition behind it.</p>
+  <div class="cta-btns">
+    <a href="/diet" class="btn btn-dark">View diet plans →</a>
+    <a href="/guides" class="btn btn-outline-dark">Read training guides →</a>
+  </div>
+</div>
+
+<footer><div class="footer-brand"><a href="/" class="nav-logo"><div class="nav-logo-icon">F</div><span class="nav-logo-text">Formly</span></a><p>Science-backed exercise guides for every goal.</p></div><div class="footer-col"><h4>By goal</h4><a href="#sec-fat-loss">Fat loss</a><a href="#sec-weight-loss">Weight loss</a><a href="#sec-muscle">Muscle building</a><a href="#sec-bodybuilding">Bodybuilding</a></div><div class="footer-col"><h4>More</h4><a href="#sec-strength">Strength</a><a href="#sec-cardio">Cardio</a><a href="#sec-core">Core</a></div><div class="footer-col"><h4>Other pages</h4><a href="/diet">Diet plans</a><a href="/guides">Guides</a><a href="/">Home</a></div></footer>
+<div class="footer-btm"><p>© 2026 Formly. Educational purposes only. Warm up before every session. Consult a professional if you have injuries or medical conditions.</p></div>
+
+<script>
+const exercises=[
+  // FAT LOSS
+  {cat:'fat-loss',icon:'🔥',name:'Burpees',muscles:['Full body','Chest','Legs'],joints:['Ankles','Wrists'],level:'Beginner',equip:'None',goals:['fat-loss','cardio','weight-loss'],desc:'The ultimate fat-burning exercise. Engages every major muscle group and spikes heart rate to near-maximum within seconds. Burns up to 10 calories per minute — one of the highest calorie-burn exercises per unit time.',sets:[{g:'Fat loss',s:'4',r:'15–20',rest:'30 sec'},{g:'Conditioning',s:'5',r:'10',rest:'20 sec'}],cues:['Jump back with control — don\'t let hips collapse','Keep core braced throughout the entire movement','Jump and reach arms overhead at the top — get full hip extension','Land softly, absorbing through ankles → knees → hips'],mistake:'Rushing reps with poor form instead of controlled explosive quality reps.'},
+  {cat:'fat-loss',icon:'⚡',name:'HIIT sprints',muscles:['Legs','Glutes','Core'],joints:['Knees','Hips','Ankles'],level:'All levels',equip:'Treadmill or open space',goals:['fat-loss','cardio','weight-loss'],desc:'High-Intensity Interval Training sprints create the EPOC (excess post-exercise oxygen consumption) effect — your body continues burning elevated calories for 24–48 hours after the session. 20 minutes of HIIT matches the fat-burning effect of 45 minutes of steady-state cardio.',sets:[{g:'Fat loss (20/40)',s:'8–10',r:'20 sec sprint / 40 sec walk',rest:'None'},{g:'Advanced (30/30)',s:'10',r:'30 sec max / 30 sec rest',rest:'None'}],cues:['Warm up 5 min at easy pace before your first sprint','Drive arms back powerfully — leg speed follows arm speed','Land on midfoot or forefoot, never on heel during sprints','Cool down fully after — stopping abruptly causes blood pooling'],mistake:'Going too fast on interval 1 and dying by interval 4 — start at 85%, not 100%.'},
+  {cat:'fat-loss',icon:'🦵',name:'Jump squats',muscles:['Quads','Glutes','Calves','Core'],joints:['Knees','Hips','Ankles'],level:'Beginner',equip:'None',goals:['fat-loss','muscle','weight-loss'],desc:'Plyometric squat that combines strength with explosive power — recruiting fast-twitch fibres while spiking heart rate. The eccentric landing phase (controlled descent) also creates significant muscle stimulus, meaning you build lower body muscle while burning fat.',sets:[{g:'Fat loss',s:'4',r:'15',rest:'30 sec'},{g:'Power/strength',s:'5',r:'8',rest:'90 sec'}],cues:['Squat to 90° before exploding upward — don\'t half-squat','Arms swing overhead at peak to maximise jump height','Land softly: toes first, then roll to midfoot, absorb through knee bend','Immediately descend into next squat on landing to maintain plyometric effect'],mistake:'Landing stiff-legged with straight knees — absorb the impact properly.'},
+  {cat:'fat-loss',icon:'🧗',name:'Mountain climbers',muscles:['Core','Shoulders','Hip flexors','Legs'],joints:['Wrists','Shoulders'],level:'Beginner',equip:'None',goals:['fat-loss','core','weight-loss'],desc:'Full-body cardio movement that targets core, shoulders, and legs simultaneously. Performed at pace, it becomes one of the most effective fat-burning bodyweight exercises available. The cross-body variation adds rotational core work.',sets:[{g:'Fat loss',s:'3',r:'45 sec continuous',rest:'20 sec'},{g:'HIIT',s:'5',r:'30 sec fast / 10 sec rest',rest:'None'}],cues:['Keep hips perfectly level — no piking or sagging throughout','Drive knee towards opposite elbow for the cross-body rotation variation','Shoulders directly over wrists at all times','Faster is only better if form stays perfect — quality beats speed'],mistake:'Letting hips rise (piking up) to compensate for weak core.'},
+  {cat:'fat-loss',icon:'🏋️',name:'Kettlebell swings',muscles:['Glutes','Hamstrings','Back','Core','Forearms'],joints:['Hips','Knees','Shoulders'],level:'Intermediate',equip:'Kettlebell',goals:['fat-loss','strength'],desc:'One of the most efficient fat-burning exercises in existence. The explosive hip hinge pattern targets the entire posterior chain while functioning as high-intensity cardio. 20 minutes of KB swings burns approximately 400 calories — similar to running at 10km/h.',sets:[{g:'Fat loss (endurance)',s:'5',r:'20',rest:'30 sec'},{g:'HIIT protocol',s:'10',r:'10',rest:'15 sec'}],cues:['This is a HIP HINGE, not a squat — push the hips back, not bend the knees','The power comes from driving the hips forward explosively at the bottom','Let the bell float naturally to chest height — don\'t muscle it up with your arms','Hike the bell back between legs on the downswing — like hiking a football'],mistake:'Squatting down instead of hinging at hips — turns it into a front squat.'},
+  // WEIGHT LOSS
+  {cat:'weight-loss',icon:'🚶',name:'Brisk walking (LISS)',muscles:['Legs','Core','Glutes'],joints:['Knees (low impact)','Hips'],level:'Beginner',equip:'None',goals:['weight-loss','cardio','fat-loss'],desc:'The most underrated weight loss tool. 10,000 steps per day burns an additional 300–500 calories — without touching your formal exercise routine. Low-impact, sustainable every day, and improves insulin sensitivity significantly. NEAT (non-exercise activity thermogenesis) from walking can account for up to 50% of total daily calorie burn.',sets:[{g:'Weight loss',s:'Daily',r:'30–60 min at brisk pace',rest:'N/A'},{g:'LISS cardio',s:'1',r:'45–60 min at 60–70% max HR',rest:'N/A'}],cues:['Walk at a pace where you could hold a conversation but would rather not','Swing arms naturally — this increases calorie burn by 5–10%','Flat ground works; add incline for significantly higher calorie burn','Post-meal walks (10–15 min) have the biggest impact on blood glucose'],mistake:'Not doing it because it feels too easy — the cumulative effect is massive.'},
+  {cat:'weight-loss',icon:'🏊',name:'Swimming',muscles:['Full body','Shoulders','Core','Legs'],joints:['Low impact throughout'],level:'All levels',equip:'Pool',goals:['weight-loss','cardio','fat-loss'],desc:'The ultimate low-impact full-body cardio. Burns 400–700 calories per hour without joint stress — making it ideal for heavier individuals, older beginners, or anyone with knee, back, or hip issues. The water resistance provides simultaneous strength and cardio benefit.',sets:[{g:'Continuous (weight loss)',s:'1',r:'30–45 min steady swimming',rest:'Minimal'},{g:'Interval (fat loss)',s:'8',r:'50m hard, 50m easy',rest:'20 sec'}],cues:['Master freestyle technique before increasing intensity — inefficient stroke wastes energy on fighting water','Exhale underwater through nose/mouth, inhale by turning head to side','Keep body horizontal — don\'t let hips sink (kick from hips, not knees)','Use pull buoy for upper body focus if legs are fatigued'],mistake:'Poor breathing technique causing panic and stopping early.'},
+  {cat:'weight-loss',icon:'🚴',name:'Cycling (steady state)',muscles:['Quads','Hamstrings','Glutes','Calves'],joints:['Knees (low impact)','Hips'],level:'Beginner',equip:'Bike or stationary bike',goals:['weight-loss','cardio','fat-loss'],desc:'Low-impact cardio that is joint-friendly and excellent for weight loss beginners or those with knee issues. Can sustain for longer durations than high-impact cardio, meaning more total calories burned per session. Indoor cycling removes weather barriers.',sets:[{g:'Weight loss (LISS)',s:'1',r:'45–60 min at 60–70% HR',rest:'N/A'},{g:'Endurance build',s:'1',r:'Start 20 min, add 5 min/week',rest:'N/A'}],cues:['Seat height: slight knee bend (10–15°) at the bottom of the pedal stroke','Pedal cadence for LISS: 80–90 RPM at moderate resistance','Don\'t lock out knees at top of stroke — keep soft throughout','Sitting upright burns fewer calories than a forward lean — choose based on comfort'],mistake:'Going too hard and stopping early — a moderate pace for 45+ min beats 10 min of maximal effort.'},
+  {cat:'weight-loss',icon:'🧘',name:'Yoga & mobility work',muscles:['Full body','Core','Hip flexors'],joints:['All joints'],level:'Beginner',equip:'Yoga mat',goals:['weight-loss','core'],desc:'Often overlooked for weight loss, but consistent yoga practice burns 200–400 calories per session, dramatically reduces stress hormones (cortisol drives fat storage), improves sleep quality, and increases body awareness leading to better food choices. Not a replacement for cardio but a powerful complement.',sets:[{g:'Weight loss',s:'Daily',r:'20–30 min morning session',rest:'N/A'},{g:'Recovery',s:'3×/week',r:'45–60 min session',rest:'N/A'}],cues:['Focus on breathing deeply — this activates the parasympathetic system and lowers cortisol','Downward dog, warrior series, and sun salutations burn the most calories in yoga','Hold each pose 5–8 breaths for maximum muscle activation','Morning practice before food maximises cortisol reduction for the day'],mistake:'Only doing passive stretching without full practice — the active flows burn calories.'},
+  // MUSCLE BUILDING
+  {cat:'muscle',icon:'🏋️',name:'Barbell back squat',muscles:['Quads','Glutes','Hamstrings','Core','Erectors'],joints:['Knees','Hips','Ankles'],level:'Intermediate',equip:'Barbell + rack',goals:['muscle','strength','fat-loss'],desc:'The king of all exercises. The barbell squat activates more total muscle mass than any other movement, making it the highest single-exercise return on time investment. A strong squat transfers to everything — sports, daily life, and every other gym lift.',sets:[{g:'Hypertrophy',s:'4',r:'8–12',rest:'90 sec'},{g:'Strength',s:'5',r:'5',rest:'3 min'}],cues:['Bar rests on upper traps (low bar) or across the shoulders (high bar) — never on your neck','Brace your core as hard as possible before descending — 360° brace','Knees track over toes throughout — push them OUT on the way down','Drive from heels and mid-foot — not your toes'],mistake:'Knees caving inward (valgus collapse) on the way up — strengthen glutes and focus on external rotation.'},
+  {cat:'muscle',icon:'📦',name:'Barbell bench press',muscles:['Pectorals','Anterior delts','Triceps'],joints:['Shoulders','Elbows','Wrists'],level:'Beginner',equip:'Barbell + bench',goals:['muscle','strength','bodybuilding'],desc:'The definitive upper-body pushing movement. Builds chest size and thickness, shoulder development, and pressing strength. The flat bench press is the most popular gym exercise globally — and for good reason. Masters the horizontal pushing pattern that transfers to all sports.',sets:[{g:'Hypertrophy',s:'4',r:'8–12',rest:'75 sec'},{g:'Strength',s:'5',r:'3–5',rest:'3 min'}],cues:['Retract shoulder blades fully and press them into the bench — maintain this throughout','Slight arch in lower back (natural arch, not extreme) — this is protective and powerful','Elbows at 45–75° to torso — not flared to 90° (risks rotator cuff)','Lower bar to nipple line, brief pause, then drive up explosively'],mistake:'Bouncing the bar off chest — removes tension and increases injury risk.'},
+  {cat:'muscle',icon:'🔝',name:'Pull-ups / Chin-ups',muscles:['Lats','Biceps','Rhomboids','Core'],joints:['Shoulders','Elbows'],level:'Intermediate',equip:'Pull-up bar',goals:['muscle','bodybuilding','strength'],desc:'The single best test of upper-body relative strength and the best lat-width exercise in existence. Wide grip pull-ups build the lat flare (V-taper), while chin-ups (underhand grip) target lower lats and biceps more. Require no equipment beyond a bar.',sets:[{g:'Hypertrophy',s:'4',r:'8–12',rest:'90 sec'},{g:'Volume approach',s:'5',r:'Max reps each set',rest:'2 min'}],cues:['Start from dead hang with shoulder blades depressed (not hunched)','Initiate with scapular retraction — pull shoulder blades together first, THEN pull with arms','Chin clears the bar — don\'t stop at eye height','Control the descent: 2–3 second negative (eccentric) for maximum stimulus'],mistake:'Using momentum and kipping rather than controlled full reps.'},
+  {cat:'muscle',icon:'🦾',name:'Incline dumbbell press',muscles:['Upper chest','Front delts','Triceps'],joints:['Shoulders','Elbows'],level:'Beginner',equip:'Dumbbells + incline bench',goals:['muscle','bodybuilding'],desc:'Specifically targets the upper chest — the most visually impactful and often most underdeveloped part of the pec. A strong upper chest creates the "armour plate" appearance and fills out the top of shirts. The dumbbell variation allows greater range of motion than the barbell.',sets:[{g:'Hypertrophy',s:'4',r:'10–15',rest:'75 sec'},{g:'Drop set finishing',s:'3',r:'12/10/8 with 20% weight drop',rest:'60 sec'}],cues:['Set bench to 30–45° — steeper than 45° hits shoulders more than chest','Lower dumbbells with elbows at 70–75°, not 90° which stresses shoulders','Touch or nearly touch dumbbells at top of the movement for peak contraction','Control the lowering phase: 3 seconds down, explosive up'],mistake:'Setting the bench too steep — upper chest becomes anterior delt exercise.'},
+  {cat:'muscle',icon:'🎯',name:'Romanian deadlift (RDL)',muscles:['Hamstrings','Glutes','Erectors','Core'],joints:['Hips','Knees'],level:'Intermediate',equip:'Barbell or dumbbells',goals:['muscle','bodybuilding','strength'],desc:'The best hamstring and glute exercise in the gym. Unlike conventional deadlifts, RDLs maintain constant tension on the hamstrings throughout the entire range of motion, making them highly effective for hypertrophy. Essential for developing posterior chain and preventing hamstring injuries.',sets:[{g:'Hypertrophy',s:'4',r:'10–12',rest:'90 sec'},{g:'Strength',s:'4',r:'6–8',rest:'2 min'}],cues:['Push hips back — the bar stays in contact with legs the whole way down','Stop when hips can\'t push further back without rounding the lower back','Feel a deep stretch in your hamstrings at the bottom — that\'s the stimulus','Drive hips forward explosively on the way up — hip extension is the movement'],mistake:'Bending knees excessively — turns it into a conventional deadlift and removes hamstring emphasis.'},
+  {cat:'muscle',icon:'🦵',name:'Bulgarian split squat',muscles:['Quads','Glutes','Hamstrings','Core'],joints:['Knees','Hips','Ankles'],level:'Intermediate',equip:'Dumbbells + bench',goals:['muscle','strength'],desc:'Arguably the most effective unilateral leg exercise. Forces each leg to work independently, correcting muscle imbalances while producing serious quad and glute development. The elevated rear foot increases range of motion beyond a standard lunge.',sets:[{g:'Hypertrophy',s:'4',r:'10–12 per leg',rest:'75 sec'},{g:'Strength',s:'3',r:'6–8 per leg',rest:'2 min'}],cues:['Rear foot on bench at mid-shin height — higher creates more hip flexor strain','Front foot far enough forward that the knee stays behind the toe at the bottom','Lower until rear knee almost touches the floor for full range','Keep torso upright — leaning forward shifts emphasis to glutes, which you may want'],mistake:'Front foot too close to bench — knee drifts far in front of toes with heavy load.'},
+  // BODYBUILDING
+  {cat:'bodybuilding',icon:'💎',name:'Cable lateral raises',muscles:['Lateral deltoid','Supraspinatus'],joints:['Shoulders'],level:'Beginner',equip:'Cable machine',goals:['bodybuilding','muscle'],desc:'Builds the "capped" 3D shoulder look that is the hallmark of a great physique. Cable variation provides constant tension throughout the entire range of motion — unlike dumbbells which lose tension at the bottom. Essential for shoulder width and the classic V-taper.',sets:[{g:'Hypertrophy',s:'4',r:'12–20',rest:'45 sec'},{g:'Superset with OHP',s:'3',r:'15 each after pressing sets',rest:'30 sec'}],cues:['Lead with the elbow, not the wrist — wrists stay neutral','Raise to exactly shoulder height — no higher (traps take over above)','10–15° forward lean targets the lateral head more directly','Use very light weight — lateral delts are small muscles; form beats weight here'],mistake:'Shrugging the traps to assist the movement — traps, not delts, do the work.'},
+  {cat:'bodybuilding',icon:'🦶',name:'Leg press',muscles:['Quads','Glutes','Hamstrings','Calves'],joints:['Knees','Hips'],level:'Beginner',equip:'Leg press machine',goals:['bodybuilding','muscle'],desc:'Allows heavier loading than any squat variation, making it ideal for high-volume leg hypertrophy work. Foot placement dramatically changes muscle emphasis. After heavy squats, the leg press allows you to accumulate more volume without spinal fatigue.',sets:[{g:'Hypertrophy',s:'4',r:'12–20',rest:'60 sec'},{g:'High-rep burnout',s:'2',r:'30–50',rest:'90 sec'}],cues:['Foot position: higher = more glutes/hams, lower = more quads, wide = inner thigh','Never lock out knees at the top — maintain a slight bend to keep tension on muscles','Depth: thighs parallel to platform as minimum — go lower if flexibility allows','Don\'t let knees cave in at any point — push them out against the pad'],mistake:'Using excessive weight with half range of motion — always go deep.'},
+  {cat:'bodybuilding',icon:'💪',name:'Preacher curl',muscles:['Bicep peak','Brachialis'],joints:['Elbows'],level:'Beginner',equip:'EZ-bar + preacher bench',goals:['bodybuilding','muscle'],desc:'The best exercise for developing bicep peak (height). The preacher bench eliminates shoulder involvement and prevents cheating, meaning every rep is isolated pure bicep work. Specifically targets the long head of the bicep which determines how "peaked" the muscle looks when flexed.',sets:[{g:'Hypertrophy',s:'3',r:'10–12',rest:'60 sec'},{g:'Superset with pushdowns',s:'3',r:'12',rest:'45 sec'}],cues:['Upper arm stays in contact with the pad throughout — no lifting off','Fully extend elbow at the bottom for maximum bicep stretch','Curl to chin level — feel the peak contraction','Lower with a 3-second count — the eccentric phase builds the most size'],mistake:'Stopping short at the bottom — full extension at the bottom is where peak hypertrophy happens.'},
+  {cat:'bodybuilding',icon:'🔻',name:'Tricep pushdowns (cable)',muscles:['Tricep long head','Lateral head','Medial head'],joints:['Elbows'],level:'Beginner',equip:'Cable machine',goals:['bodybuilding','muscle'],desc:'Triceps make up 2/3 of upper arm size — yet most people overemphasise biceps. Cable pushdowns provide constant tension and are the best high-volume tricep exercise for bodybuilding. V-bar targets the lateral head (outer arm), rope targets medial head and creates the "horseshoe" split.',sets:[{g:'Hypertrophy',s:'4',r:'12–15',rest:'45 sec'},{g:'Triple drop set',s:'2',r:'15/12/10 — drop weight each set',rest:'90 sec between sets'}],cues:['Elbows pinned to sides of torso — don\'t let them drift forward or back','Fully extend elbow at the bottom — don\'t stop 10° short','Slow eccentric: 3 seconds down dramatically increases muscle stimulus','With rope: at the bottom of the movement, separate the rope handles to maximise peak contraction'],mistake:'Using momentum and whole-body lean to move heavy weight rather than isolating the tricep.'},
+  {cat:'bodybuilding',icon:'🏅',name:'Face pulls',muscles:['Rear deltoid','External rotators','Rhomboids','Traps'],joints:['Shoulders','Elbows'],level:'Beginner',equip:'Cable machine + rope attachment',goals:['bodybuilding','muscle'],desc:'The single best exercise for shoulder health and rear delt development. Most people overtrain the front delts (from pressing) and undertrain the rear. Face pulls correct this imbalance, protect rotator cuffs, and build the round, full shoulder development visible from every angle.',sets:[{g:'Rear delt',s:'4',r:'15–20',rest:'45 sec'},{g:'Shoulder health',s:'3',r:'20',rest:'30 sec'}],cues:['Set cable at upper chest or forehead height','Pull rope to your face, separating the rope at your ears at the end','External rotate your shoulders — thumbs pointing behind you at the end position','Think: "show your armpits" at the peak of the movement'],mistake:'Using too much weight and turning it into a row — the movement should look like you\'re pulling your ears.'},
+  // STRENGTH
+  {cat:'strength',icon:'⚡',name:'Conventional deadlift',muscles:['Entire posterior chain','Traps','Core','Grip'],joints:['Hips','Knees','Ankles'],level:'Intermediate',equip:'Barbell + plates',goals:['strength','muscle'],desc:'Pound for pound, the most effective exercise ever created. Works more muscle mass simultaneously than any other movement. A 150kg deadlift engages over 200 muscles. The king of strength movements — and the single best indicator of overall strength.',sets:[{g:'Strength',s:'5',r:'3–5',rest:'3–4 min'},{g:'Max power (90%+ 1RM)',s:'3',r:'1–3',rest:'5 min'}],cues:['Bar over mid-foot (about 2.5cm from shins) before you even touch it','Hip-width stance, toes angled out 15–30°, grip just outside legs','Create tension: take slack out of the bar before pulling (you\'ll hear a click)','Think: "push the floor away" rather than pull the bar up — it\'s a leg press that lifts the bar'],mistake:'Jerking the bar off the floor — this transfers stress to the lower back. Build tension first.'},
+  {cat:'strength',icon:'🏆',name:'Barbell overhead press',muscles:['All deltoid heads','Triceps','Upper back','Core'],joints:['Shoulders','Elbows','Wrists'],level:'Intermediate',equip:'Barbell',goals:['strength','muscle'],desc:'The truest test of upper body pressing strength. Often neglected in favour of the bench press, but the overhead press builds complete shoulder development, tricep mass, and pressing power that transfers to every sport. Also requires significant core bracing, making it a full-body movement.',sets:[{g:'Strength',s:'5',r:'5',rest:'3 min'},{g:'Hypertrophy',s:'4',r:'8',rest:'90 sec'}],cues:['Grip slightly wider than shoulder width, wrists directly over elbows','Bar rests on front deltoids in the "rack position" — don\'t let it rest on your collarbone','Brace core maximally — imagine someone is about to punch your stomach hard','Bar moves in a slight backward arc around your face — not straight up'],mistake:'Excessive lower back arch (hip extension) to compensate for weak overhead mobility.'},
+  {cat:'strength',icon:'🦵',name:'Front squat',muscles:['Quads','Core','Upper back'],joints:['Knees','Hips','Ankles','Wrists'],level:'Advanced',equip:'Barbell',goals:['strength','muscle'],desc:'Develops elite quad strength while demanding an extremely upright torso position. Used by Olympic weightlifters as the foundational squat pattern. Significantly harder than back squat because of wrist and thoracic spine mobility requirements. Builds incredible quad size and core strength.',sets:[{g:'Strength',s:'5',r:'5',rest:'3 min'},{g:'Olympic prep',s:'4',r:'3',rest:'3 min'}],cues:['Learn the "clean grip" (bar on fingertips on delts) or cross-arm grip — both require upright torso','Elbows MUST stay high (parallel to floor) throughout — if they drop, bar rolls forward','Ankle mobility is the limiting factor for most people — stretch calves and use heel elevation if needed','Sit straight down between your legs — more vertical than back squat'],mistake:'Elbows dropping and bar rolling forward — this is always an upper back or mobility issue, not a strength issue.'},
+  {cat:'strength',icon:'💥',name:'Sumo deadlift',muscles:['Glutes','Inner thighs','Quads','Back'],joints:['Hips','Knees'],level:'Intermediate',equip:'Barbell + plates',goals:['strength','muscle'],desc:'Wide stance deadlift variation used by powerlifters to generate more force and reduce ROM. Specifically targets the glutes and inner thighs more than the conventional form. Many people pull more weight with sumo due to shorter range of motion and different biomechanical advantage.',sets:[{g:'Strength',s:'5',r:'3–5',rest:'3–4 min'},{g:'Hypertrophy',s:'4',r:'6–8',rest:'2 min'}],cues:['Wide stance: feet 1.5–2× shoulder width, toes pointed out 30–60°','Grip inside the legs (opposite of conventional) — arms drop straight down','Push knees out hard on the way up — keep them tracking over toes','Shorter range of motion means you can often lift heavier — use this for ego-free strength testing'],mistake:'Stance not wide enough — if it feels identical to conventional, you\'re not sumo squatting.'},
+  // CARDIO
+  {cat:'cardio',icon:'🚴',name:'Cycling intervals (HIIT)',muscles:['Quads','Hamstrings','Glutes'],joints:['Knees (low impact)','Hips'],level:'All levels',equip:'Stationary bike / road bike',goals:['cardio','fat-loss'],desc:'Cycling HIIT provides the fat-burning benefits of sprinting without the joint impact of running. Ideal for heavier individuals or anyone with knee issues. Bike can be adjusted for exact resistance levels, making it the most programmable cardio option.',sets:[{g:'HIIT fat loss',s:'10',r:'30 sec max effort / 90 sec easy',rest:'None'},{g:'LISS weight loss',s:'1',r:'45 min at 65% max HR',rest:'N/A'}],cues:['Saddle height: slight knee bend (10°) at the bottom of the pedal stroke','Cadence for LISS: 80–100 RPM; HIIT: pedal as fast as safely possible','Resistance should match intent: LISS = moderate, HIIT = heavy','Stand on the pedals during HIIT intervals for higher power output'],mistake:'Setting resistance too low — spinning fast with low resistance burns far fewer calories.'},
+  {cat:'cardio',icon:'🎽',name:'Jump rope (skipping)',muscles:['Calves','Shoulders','Core'],joints:['Ankles','Knees (low impact)'],level:'All levels',equip:'Jump rope',goals:['cardio','fat-loss'],desc:'Burns 700–800 calories per hour — more than moderate running. Simultaneously improves coordination, foot speed, and cardiovascular fitness. Only requires a rope, making it the most accessible, portable cardio tool. Double unders roughly double the calorie burn.',sets:[{g:'Continuous',s:'1',r:'10–20 min',rest:'Rest when form breaks'},{g:'HIIT',s:'10',r:'30 sec fast, 30 sec rest',rest:'None'}],cues:['Jump only 2–3cm off the ground — the rope just needs to pass under','Wrists do the rotating — not the whole arm swinging','Land on balls of feet, not flat-footed','Consistent rhythm beats faster speed — find your cadence first, then add speed'],mistake:'Jumping too high — wasted effort and harder on the joints. Keep jumps minimal.'},
+  {cat:'cardio',icon:'🥊',name:'Shadow boxing / boxing',muscles:['Shoulders','Core','Legs','Back'],joints:['Shoulders','Wrists','Hips'],level:'Beginner',equip:'None / boxing gloves + bag',goals:['cardio','fat-loss','weight-loss'],desc:'One of the highest-calorie-burning cardio activities available — 500–800 calories per hour. Builds coordination, spatial awareness, shoulder endurance, and core rotational strength simultaneously. Far more mentally engaging than stationary cardio, making it easier to sustain.',sets:[{g:'Cardio boxing',s:'6',r:'3 min rounds / 1 min rest',rest:'60 sec between rounds'},{g:'LISS bags work',s:'1',r:'30 min steady on bag',rest:'N/A'}],cues:['Stay on the balls of your feet — boxers never stand flat-footed','Rotate your whole torso on every punch — power comes from the hips, not the arm','Keep hands up near your face when not punching — engage the shoulder endurance','Exhale sharply on every punch — this tightens the core and forces consistent breathing'],mistake:'Only punching with arms — you should feel the core and legs working every punch.'},
+  // CORE
+  {cat:'core',icon:'🧘',name:'Plank (front hold)',muscles:['Rectus abdominis','Transverse abs','Erectors','Shoulders'],joints:['Wrists or elbows','Shoulders'],level:'Beginner',equip:'None',goals:['core','fat-loss','weight-loss'],desc:'The foundation of core strength. Develops anti-extension stability — the ability to resist the spine extending under load. This transfers directly to squats, deadlifts, and overhead pressing. Essential for back health.',sets:[{g:'Endurance',s:'3',r:'30–60 sec hold',rest:'30 sec'},{g:'Max progression',s:'4',r:'Max time each set',rest:'45 sec'}],cues:['Create a perfectly straight line: head → heels. No pike, no sag.','Squeeze glutes and quads hard — full body tension, not just abs','Pull your navel toward your spine — feel the deep transverse abdominis engage','Look at a spot 15cm in front of hands — neutral neck position'],mistake:'Holding breath — breathe normally throughout. If you can\'t breathe, you\'re going too long.'},
+  {cat:'core',icon:'💫',name:'Dead bug',muscles:['Transverse abs','Core stabilisers','Hip flexors'],joints:['Hips','Lower back (protected)'],level:'Beginner',equip:'None',goals:['core'],desc:'One of the best core exercises for people with lower back issues. Teaches the deep core to stabilise the spine while the limbs move — exactly what\'s required in squats, deadlifts, and sports. The lower back must not leave the floor at any point during this exercise.',sets:[{g:'Core stability',s:'3',r:'8–10 each side slow',rest:'45 sec'},{g:'Beginner',s:'2',r:'6 each side',rest:'60 sec'}],cues:['Press your lower back firmly into the floor — this must stay in contact throughout','Lower opposite arm and leg simultaneously at the same speed','EXHALE as you lower the limbs — exhaling forces core bracing','If your lower back lifts off the floor, reduce range of motion immediately'],mistake:'Rushing the movement — this is slow and controlled. Speed defeats the purpose entirely.'},
+  {cat:'core',icon:'🌀',name:'Russian twist',muscles:['Obliques','Transverse abs','Hip flexors'],joints:['Hips','Thoracic spine'],level:'Beginner',equip:'None / medicine ball',goals:['core','bodybuilding'],desc:'Develops oblique strength and rotational core stability. Strong obliques protect the spine during rotation movements, improve athletic rotational power (throwing, swinging, kicking), and create the defined waist visible at low body fat levels.',sets:[{g:'Hypertrophy',s:'3',r:'20 total (10 each side)',rest:'45 sec'},{g:'Weighted',s:'4',r:'15 each side',rest:'30 sec'}],cues:['Rotate from the ribcage and thoracic spine — not just swinging the arms','Lean back to 45° and maintain this angle throughout','Feet can be flat on floor (easier) or raised (harder)','Touch weight to the floor on each side for full range'],mistake:'Using momentum and just waving arms side to side — the torso must rotate.'},
+  {cat:'core',icon:'⬆️',name:'Hanging leg raises',muscles:['Lower abs','Hip flexors','Core','Grip'],joints:['Hips','Shoulders'],level:'Intermediate',equip:'Pull-up bar',goals:['core','bodybuilding'],desc:'The most demanding bodyweight ab exercise. Forces grip and shoulder stability while targeting the notoriously difficult lower abs. Hanging removes any cheating that floor-based movements allow. Visible lower ab development comes from both this exercise and very low body fat.',sets:[{g:'Lower abs',s:'4',r:'10–15',rest:'45 sec'},{g:'L-sit hold',s:'3',r:'5–10 sec hold at 90°',rest:'60 sec'}],cues:['Posterior pelvic tilt at the top — tuck tailbone to fully contract lower abs','Keep legs straight for maximum difficulty (bent knees = significantly easier)','Control the eccentric: 3-second lowering phase — don\'t drop from the top','If grip fatigues before abs, use lifting straps to continue the set'],mistake:'Swinging legs up with momentum rather than controlled hip flexion.'},
+  {cat:'core',icon:'🔄',name:'Cable woodchops',muscles:['Obliques','Transverse abs','Glutes','Shoulders'],joints:['Hips','Thoracic spine','Shoulders'],level:'Intermediate',equip:'Cable machine',goals:['core','bodybuilding'],desc:'Trains the obliques under load through a full rotational pattern — the most functional core movement pattern for sports and daily life. The cable provides constant tension throughout the movement, making it more effective than bodyweight rotation exercises for oblique hypertrophy.',sets:[{g:'Oblique strength',s:'3',r:'12 each side',rest:'45 sec'},{g:'Rotational power',s:'4',r:'8 each side (explosive)',rest:'60 sec'}],cues:['Movement comes from the hips and core rotating — not arms pulling the cable','Plant feet wide and keep them fixed throughout','"Chop" from high-to-low or low-to-high depending on variation','Keep arms relatively straight — they\'re just levers connecting your core to the cable'],mistake:'Bending the arms and turning it into a horizontal rowing movement.'},
+];
+
+const programs=[
+  {name:'Fat Burn Circuit (4-week)',desc:'HIIT + resistance training for maximum fat loss. Alternating between cardio and lifting.',days:['W','R','W','R','L','R','R'],on:[0,2,4],rest:[1,3,5,6],exs:[{n:'Burpees',s:'4×15',t:'Fat loss'},{n:'HIIT sprints',s:'8×20s on/40s off',t:'Cardio'},{n:'Kettlebell swings',s:'5×20',t:'Fat loss'},{n:'Jump squats',s:'4×15',t:'Fat loss'},{n:'Mountain climbers',s:'3×45s',t:'Core'}]},
+  {name:'Push / Pull / Legs — 5 Day',desc:'The most popular hypertrophy split. Each muscle group trained 2× per week.',days:['P','P','L','R','P','P','R'],on:[0,1,2,4,5],rest:[3,6],exs:[{n:'Bench press',s:'4×8–12',t:'Muscle'},{n:'Pull-ups',s:'4×8–12',t:'Muscle'},{n:'Barbell squat',s:'4×8–12',t:'Muscle'},{n:'Incline DB press',s:'3×12',t:'Bodybuilding'},{n:'Romanian deadlift',s:'4×10',t:'Muscle'}]},
+  {name:'Upper / Lower Strength',desc:'4-day strength-focused split. Heavy compound work for raw strength gains.',days:['U','L','R','U','L','R','R'],on:[0,1,3,4],rest:[2,5,6],exs:[{n:'Overhead press',s:'5×5',t:'Strength'},{n:'Conventional deadlift',s:'5×3',t:'Strength'},{n:'Front squat',s:'4×5',t:'Strength'},{n:'Sumo deadlift',s:'3×5',t:'Strength'},{n:'Pull-ups',s:'5×5',t:'Strength'}]},
+  {name:'Bodybuilding Aesthetics — 5 Day',desc:'Isolation-heavy, high-volume programme for muscle definition and sculpting.',days:['C','B','L','S','A','R','R'],on:[0,1,2,3,4],rest:[5,6],exs:[{n:'Incline DB press',s:'4×12',t:'Bodybuilding'},{n:'Cable lateral raises',s:'4×15',t:'Bodybuilding'},{n:'Leg press',s:'4×20',t:'Bodybuilding'},{n:'Preacher curl',s:'4×12',t:'Bodybuilding'},{n:'Tricep pushdowns',s:'4×15',t:'Bodybuilding'}]},
+  {name:'Weight Loss Beginner Plan',desc:'3 days cardio + 2 days light resistance. Builds the habit of consistent exercise.',days:['C','S','W','C','S','R','R'],on:[0,1,2,3,4],rest:[5,6],exs:[{n:'Brisk walking / cycling',s:'3×45 min',t:'Weight loss'},{n:'Bodyweight squats',s:'3×15',t:'Weight loss'},{n:'Swimming (optional)',s:'30 min',t:'Weight loss'},{n:'Yoga / stretching',s:'20 min',t:'Core'},{n:'Jump rope',s:'3×5 min',t:'Cardio'}]},
+  {name:'Core & Conditioning (add-on)',desc:'Add this 3× per week as a 15-min finisher to any primary programme.',days:['C','R','C','R','C','R','R'],on:[0,2,4],rest:[1,3,5,6],exs:[{n:'Plank hold',s:'3×60 sec',t:'Core'},{n:'Dead bug',s:'3×10 each',t:'Core'},{n:'Hanging leg raises',s:'4×12',t:'Core'},{n:'Russian twist',s:'3×20',t:'Core'},{n:'Cable woodchops',s:'3×12 each',t:'Core'}]},
+];
+
+function buildCard(e){
+  return `<div class="ex-card">
+    <div class="ec-header">
+      <div class="ec-icon">${e.icon}</div>
+      <div class="ec-titles"><h3>${e.name}</h3><p>${e.desc}</p></div>
+    </div>
+    <div class="ec-body">
+      <div class="ec-targets">${e.muscles.map(m=>`<span class="mtag">${m}</span>`).join('')}${e.joints.map(j=>`<span class="jtag">${j}</span>`).join('')}</div>
+      <div style="display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.8rem"><span class="badge ${e.level==='Beginner'?'g':e.level==='Intermediate'?'o':'r'}">${e.level}</span><span class="badge b">${e.equip}</span></div>
+      <table class="sets-tbl"><thead><tr><th>Goal</th><th>Sets</th><th>Reps</th><th>Rest</th></tr></thead><tbody>${e.sets.map(s=>`<tr><td>${s.g}</td><td>${s.s}</td><td>${s.r}</td><td>${s.rest}</td></tr>`).join('')}</tbody></table>
+      <div style="font-size:.68rem;font-weight:700;color:var(--text-mid);text-transform:uppercase;letter-spacing:.07em;margin-bottom:.32rem">Form cues</div>
+      <div class="cues">${e.cues.map(c=>`<div class="cue">${c}</div>`).join('')}</div>
+      <div class="ec-common-mistakes"><strong>⚠ Common mistake:</strong> ${e.mistake}</div>
+    </div>
+    <div class="ec-goals">${e.goals.map(g=>`<span class="badge ${g==='fat-loss'?'r':g==='muscle'?'g':g==='bodybuilding'?'p':g==='strength'?'o':g==='cardio'?'b':'t'}">${g.replace(/-/g,' ')}</span>`).join('')}</div>
+  </div>`;
+}
+
+function renderAll(){
+  const cats=['fat-loss','weight-loss','muscle','bodybuilding','strength','cardio','core'];
+  cats.forEach(c=>{
+    const idMap={'fat-loss':'fat-loss','weight-loss':'weight-loss','muscle':'muscle','bodybuilding':'bodybuilding','strength':'strength','cardio':'cardio','core':'core'};
+    document.getElementById('ex-'+idMap[c]).innerHTML=exercises.filter(e=>e.cat===c).map(buildCard).join('')||'<p style="color:var(--text-light)">No exercises in this category.</p>';
+  });
+}
+
+function filterAll(btn){
+  document.querySelectorAll('.gf-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const secs=['fat-loss','weight-loss','muscle','bodybuilding','strength','cardio','core'];
+  secs.forEach(s=>document.getElementById('sec-'+s).style.display='');
+}
+function filterGoal(btn,goal){
+  document.querySelectorAll('.gf-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  const secs=['fat-loss','weight-loss','muscle','bodybuilding','strength','cardio','core'];
+  secs.forEach(s=>document.getElementById('sec-'+s).style.display=s===goal?'':'none');
+}
+
+// Auto-filter from URL param
+const urlGoal=new URLSearchParams(location.search).get('goal');
+if(urlGoal){const btn=document.querySelector(`.gf-btn[onclick*="${urlGoal}"]`);if(btn)filterGoal(btn,urlGoal)}
+
+// Programs
+document.getElementById('programs').innerHTML=programs.map(p=>`
+  <div class="prog-card">
+    <h3>${p.name}</h3>
+    <p>${p.desc}</p>
+    <div class="prog-days">${p.days.map((d,i)=>`<div class="pd ${p.on.includes(i)?'on':p.rest.includes(i)?'rest':'off'}">${d}</div>`).join('')}</div>
+    <div class="prog-exs">${p.exs.map(e=>`<div class="pe"><span class="pe-name">${e.n}</span><div style="display:flex;gap:.42rem;align-items:center"><span class="pe-sets">${e.s}</span><span class="pe-tag">${e.t}</span></div></div>`).join('')}</div>
+  </div>`).join('');
+
+renderAll();
+</script>
+<script>
+function toggleMenu(){const h=document.getElementById('ham'),m=document.getElementById('mob-menu');h.classList.toggle('open');m.classList.toggle('open')}
+document.addEventListener('click',e=>{const h=document.getElementById('ham'),m=document.getElementById('mob-menu');if(h&&m&&!h.contains(e.target)&&!m.contains(e.target)){h.classList.remove('open');m.classList.remove('open')}});
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+<script>
+/* ── COOKIE CONSENT LOGIC ─────────────────────────────── */
+(function(){
+  var consent = localStorage.getItem('cookie-consent');
+  if(!consent){
+    setTimeout(function(){
+      var b = document.getElementById('cookie-banner');
+      if(b) b.classList.add('show');
+    }, 800);
+  } else if(consent === 'declined') {
+    // Disable GA if declined
+    window['ga-disable-G-1EMNHK4YX2'] = true;
+  }
+})();
+function acceptCookies(){
+  localStorage.setItem('cookie-consent','accepted');
+  document.getElementById('cookie-banner').classList.remove('show');
+  typeof gtag !== 'undefined' && gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted'});
+}
+function declineCookies(){
+  localStorage.setItem('cookie-consent','declined');
+  document.getElementById('cookie-banner').classList.remove('show');
+  window['ga-disable-G-1EMNHK4YX2'] = true;
+  typeof gtag !== 'undefined' && gtag('consent','update',{ad_storage:'denied',analytics_storage:'denied'});
+}
+</script>
+</body></html>

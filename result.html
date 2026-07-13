@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Your free personalised fitness and diet plan — calories, macros, weekly workout and meal plan tailored to your body type and goal.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Your Personalised Plan — Formly">
+<meta property="og:description" content="Your free personalised fitness and diet plan — calories, macros, weekly workout and meal plan tailored to your body type and goal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://formly.live/result">
+<meta property="og:site_name" content="Formly">
+<meta property="og:image" content="https://formly.live/icon-512.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your Personalised Plan — Formly">
+<meta name="twitter:description" content="Your free personalised fitness and diet plan — calories, macros, weekly workout and meal plan tailored to your body type and goal.">
+<link rel="canonical" href="https://formly.live/result">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1A2E1A">
+<meta name="google-adsense-account" content="ca-pub-3792288400696045">
+<title>Your Personalised Plan — Formly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EMNHK4YX2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EMNHK4YX2');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:#1A2E1A;--forest-mid:#2D4A2D;--lime:#A8D835;--lime-dark:#8CB82A;
+  --cream:#F5F2EC;--stone-light:#EAE5D8;--white:#fff;
+  --text-dark:#111810;--text-mid:#4A5A4A;--text-light:#7A8A7A;
+  --red:#E84040;--blue:#3B7DD8;--orange:#E88C30;--purple:#7B5EA7;--teal:#2A8A7A;
+  --r:12px;--rl:20px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{max-width:100%;overflow-x:hidden;font-family:'Inter',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding-top:env(safe-area-inset-top,0);background:rgba(26,46,26,.97);backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:space-between;padding:0 5%;height:60px;border-bottom:1px solid rgba(168,216,53,.12)}
+.nav-logo{display:flex;align-items:center;gap:.5rem;text-decoration:none}
+.nav-logo-icon{width:30px;height:30px;background:var(--lime);border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--forest)}
+.nav-logo-text{font-family:'Syne',sans-serif;font-weight:800;font-size:1.25rem;color:var(--cream)}
+
+.nav-back{background:rgba(255,255,255,.1);color:var(--cream);border:1px solid rgba(255,255,255,.2);font-size:.82rem;padding:.4rem .9rem;border-radius:50px;text-decoration:none;transition:all .15s;font-family:inherit}
+.nav-back:hover{background:rgba(255,255,255,.18)}
+
+/* RESULT HERO */
+.result-hero{background:var(--forest);padding:calc(env(safe-area-inset-top,0px) + 90px) 5% 50px;position:relative;overflow:hidden}
+.result-hero::before{content:'';position:absolute;top:-80px;right:-80px;width:min(400px,70vw);height:min(400px,70vw);border-radius:50%;background:rgba(168,216,53,.05);pointer-events:none}
+.rh-top{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem}
+.rh-badge{background:var(--lime);color:var(--forest);font-size:1.8rem;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:700}
+.rh-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--lime);margin-bottom:.3rem}
+.rh-name{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--cream);line-height:1.1}
+.rh-desc{font-size:.9rem;color:rgba(245,242,236,.62);line-height:1.7;max-width:560px;margin-bottom:2rem}
+
+/* STATS PILLARS */
+.pillars{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem;margin-bottom:2rem}
+.pillar{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:1rem;text-align:center}
+.pillar-val{font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:800;color:var(--lime);line-height:1;margin-bottom:.3rem}
+.pillar-lbl{font-size:.65rem;color:rgba(245,242,236,.5);text-transform:uppercase;letter-spacing:.06em;line-height:1.35}
+
+/* MACRO BAR */
+.macro-section{background:rgba(255,255,255,.05);border-radius:var(--r);padding:1.25rem;margin-bottom:1.5rem;border:1px solid rgba(255,255,255,.08)}
+.macro-title{font-size:.72rem;font-weight:700;color:rgba(245,242,236,.5);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.75rem}
+.macro-bar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-bottom:.5rem}
+.mb-p{background:var(--lime)}
+.mb-c{background:rgba(255,255,255,.25)}
+.mb-f{background:var(--stone-light)}
+.macro-labels{display:flex;gap:1.25rem;font-size:.75rem;color:rgba(245,242,236,.65)}
+.ml-dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:.3rem;flex-shrink:0}
+
+/* ACTION BUTTONS */
+.action-btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn-lime{display:inline-flex;align-items:center;gap:.4rem;background:var(--lime);color:var(--forest);font-weight:700;font-size:.88rem;padding:.68rem 1.4rem;border-radius:50px;text-decoration:none;transition:all .15s;border:none;cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.btn-lime:hover{background:var(--lime-dark)}
+.btn-outline{display:inline-flex;align-items:center;gap:.4rem;background:transparent;border:2px solid rgba(255,255,255,.3);color:var(--cream);font-weight:700;font-size:.88rem;padding:.68rem 1.4rem;border-radius:50px;text-decoration:none;transition:all .15s;font-family:inherit;cursor:pointer}
+.btn-outline:hover{border-color:var(--lime);color:var(--lime)}
+
+/* CONTENT SECTIONS */
+.content{padding:50px 5%}
+.content.white{background:var(--white)}
+.content.stone{background:var(--stone-light)}
+.content h2{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--forest);letter-spacing:-.4px;margin-bottom:.5rem}
+.content p.intro{font-size:.9rem;color:var(--text-mid);line-height:1.75;margin-bottom:1.75rem;max-width:600px}
+
+/* MEAL PLAN */
+.meal-plan{display:grid;gap:.65rem}
+.meal-row{background:var(--white);border:1px solid var(--stone-light);border-radius:var(--r);padding:1rem 1.1rem;display:flex;gap:1rem;align-items:flex-start}
+.meal-time{font-size:.68rem;font-weight:700;color:var(--lime-dark);text-transform:uppercase;letter-spacing:.06em;min-width:55px;padding-top:2px;flex-shrink:0}
+.meal-content h4{font-size:.9rem;font-weight:600;color:var(--forest);margin-bottom:.18rem}
+.meal-content p{font-size:.78rem;color:var(--text-light);line-height:1.45}
+.meal-kcal{display:inline-block;background:var(--cream);font-size:.68rem;font-weight:700;color:var(--text-mid);padding:.12rem .45rem;border-radius:4px;margin-top:.28rem}
+
+/* WORKOUT PLAN */
+.workout-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:.4rem;margin-bottom:1.25rem}
+.wd{padding:.45rem .2rem;text-align:center;border-radius:6px;font-size:.65rem;font-weight:700;text-transform:uppercase}
+.wd.on{background:var(--lime);color:var(--forest)}
+.wd.off{background:var(--stone-light);color:var(--text-light)}
+.workout-ex{background:var(--white);border:1px solid var(--stone-light);border-radius:var(--r);padding:.85rem 1rem;display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem}
+.we-name{font-size:.88rem;font-weight:600;color:var(--forest)}
+.we-sets{font-size:.78rem;color:var(--text-light)}
+.we-badge{font-size:.65rem;font-weight:700;background:rgba(168,216,53,.18);color:var(--lime-dark);padding:.15rem .55rem;border-radius:50px}
+
+/* TIPS GRID */
+.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.tip-item{display:flex;gap:.65rem;align-items:flex-start;background:var(--white);border:1px solid var(--stone-light);border-radius:var(--r);padding:.9rem}
+.tip-item-icon{font-size:1.35rem;flex-shrink:0}
+.tip-item h4{font-size:.84rem;font-weight:700;color:var(--forest);margin-bottom:.18rem}
+.tip-item p{font-size:.76rem;color:var(--text-light);line-height:1.55}
+
+/* PROGRESS STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{text-align:center;padding:1.1rem}
+.step-num{width:40px;height:40px;background:var(--lime);color:var(--forest);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;margin:0 auto .65rem}
+.step h4{font-size:.86rem;font-weight:700;color:var(--forest);margin-bottom:.3rem}
+.step p{font-size:.76rem;color:var(--text-light);line-height:1.55}
+
+/* AD SLOTS */
+.ad-slot{text-align:center;padding:.75rem 5%;background:rgba(0,0,0,.03);border-top:1px solid var(--stone-light);border-bottom:1px solid var(--stone-light)}
+
+.retake-btn{background:none;border:1.5px solid var(--text-light);color:var(--text-mid);font-family:inherit;font-size:.82rem;padding:.5rem 1.1rem;border-radius:50px;cursor:pointer;transition:all .15s;display:block;margin:1.5rem auto 0}
+.retake-btn:hover{border-color:var(--forest);color:var(--forest)}
+
+/* Footer same as index */
+footer{background:#0B160B;padding:2.5rem 5% 1.25rem;overflow:hidden;width:100%;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:1.5rem}
+.fc p{font-size:.78rem;color:rgba(245,242,236,.36);margin-top:.6rem;line-height:1.6}
+.fc h4{font-size:.67rem;font-weight:700;color:rgba(245,242,236,.36);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.7rem}
+.fc a{display:block;font-size:.78rem;color:rgba(245,242,236,.4);text-decoration:none;margin-bottom:.45rem;transition:color .15s}
+.fc a:hover{color:var(--lime)}
+.footer-btm{background:#0B160B;padding:.7rem 5%;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.4rem}
+.footer-btm p{font-size:.7rem;color:rgba(245,242,236,.2)}
+.fbl{display:flex;gap:1rem}
+.fbl a{font-size:.7rem;color:rgba(245,242,236,.28);text-decoration:none}
+.fbl a:hover{color:var(--lime)}
+
+@media(max-width:768px){
+  .pillars{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .tips-grid{grid-template-columns:1fr}
+  footer{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+  .pillars{grid-template-columns:1fr 1fr}
+  .workout-grid{grid-template-columns:repeat(7,1fr)}
+  .action-btns{flex-direction:column}
+  .steps{grid-template-columns:1fr}
+  footer{grid-template-columns:1fr}
+  .rh-name{font-size:1.25rem}
+}
+
+@media(display-mode:standalone){
+  nav{padding-top:env(safe-area-inset-top,44px)}
+  body{padding-top:0}
+  .hero-home,.page-hero,.result-hero,.about-hero{padding-top:calc(env(safe-area-inset-top,44px) + 80px) !important}
+}
+@supports(-webkit-touch-callout:none){
+  @media(display-mode:standalone){
+    nav{padding-top:44px;height:auto;min-height:60px;padding-bottom:0}
+  }
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo"><div class="nav-logo-icon">F</div><span class="nav-logo-text">Formly</span></a>
+  <a href="/#quiz" class="nav-back">← Retake quiz</a>
+</nav>
+
+<div class="result-hero" id="result-hero">
+  <div class="rh-top">
+    <div class="rh-badge" id="rh-badge">🎯</div>
+    <div>
+      <div class="rh-label">Your personalised plan</div>
+      <div class="rh-name" id="rh-name">Loading your plan…</div>
+    </div>
+  </div>
+  <p class="rh-desc" id="rh-desc"></p>
+  <div class="pillars" id="pillars"></div>
+  <div class="macro-section" id="macro-section"></div>
+  <div class="action-btns" id="action-btns"></div>
+</div>
+
+
+
+<!-- DAILY MEAL PLAN -->
+<div class="content white" id="meal-section">
+  <h2>🍽️ Your sample day of eating</h2>
+  <p class="intro" id="meal-intro"></p>
+  <div class="meal-plan" id="meal-plan"></div>
+  <button class="retake-btn" onclick="window.location.href='/diet#'+new URLSearchParams(location.search).get('dietAnchor')">See full diet plan with all variations →</button>
+</div>
+
+
+
+<!-- WORKOUT PLAN -->
+<div class="content stone" id="workout-section">
+  <h2 id="workout-title">💪 Your weekly workout structure</h2>
+  <p class="intro" id="workout-intro"></p>
+  <div class="workout-grid" id="workout-days"></div>
+  <div id="workout-exercises"></div>
+  <a href="#" id="workout-link" class="btn-lime" style="margin-top:1.25rem;display:inline-flex">See full exercise library →</a>
+</div>
+
+
+
+<!-- KEY TIPS FOR THIS GOAL -->
+<div class="content white">
+  <h2>⚡ Key tips for your goal</h2>
+  <p class="intro" id="tips-intro"></p>
+  <div class="tips-grid" id="tips-grid"></div>
+</div>
+
+<!-- NEXT STEPS -->
+<div class="content stone">
+  <h2 style="margin-bottom:.5rem">🗓️ Your 12-week roadmap</h2>
+  <p class="intro">Follow this framework for the first 12 weeks and you will see measurable results.</p>
+  <div class="steps" id="steps-grid"></div>
+</div>
+
+
+
+<!-- EXPLORE MORE -->
+<div class="content white" style="text-align:center">
+  <h2>Ready to go deeper?</h2>
+  <p style="font-size:.9rem;color:var(--text-mid);margin:1rem auto 1.75rem;max-width:500px;line-height:1.7">Explore the full diet plans, complete exercise library, and in-depth guides on sleep, hormones, and supplements.</p>
+  <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
+    <a href="#" id="full-diet-link" class="btn-lime">View my full diet plan →</a>
+    <a href="#" id="full-ex-link" style="display:inline-flex;align-items:center;gap:.4rem;background:var(--forest);color:var(--cream);font-weight:700;font-size:.88rem;padding:.68rem 1.4rem;border-radius:50px;text-decoration:none">Browse exercises →</a>
+    <a href="/guides" style="display:inline-flex;align-items:center;gap:.4rem;background:var(--stone-light);color:var(--forest);font-weight:700;font-size:.88rem;padding:.68rem 1.4rem;border-radius:50px;text-decoration:none">Read the guides →</a>
+  </div>
+  <button class="retake-btn" onclick="window.location.href='/#quiz'">↺ Retake quiz with different details</button>
+</div>
+
+<footer>
+  <div class="fc"><a href="/" class="nav-logo" style="text-decoration:none;display:flex;align-items:center;gap:.5rem"><div class="nav-logo-icon">F</div><span class="nav-logo-text">Formly</span></a><p>Science-backed fitness, free for everyone.</p></div>
+  <div class="fc"><h4>Workouts</h4><a href="/exercises">Exercises</a><a href="/exercises?goal=fat-loss">Fat loss</a><a href="/exercises?goal=muscle">Muscle</a></div>
+  <div class="fc"><h4>Nutrition</h4><a href="/diet">Diet plans</a><a href="/diet#keto">Keto</a><a href="/diet#vegan">Vegan</a></div>
+  <div class="fc"><h4>Guides</h4><a href="/guides">All guides</a><a href="/guides#sleep">Sleep</a></div>
+  <div class="fc"><h4>Legal</h4><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a><a href="/contact">Contact</a></div>
+</footer>
+<div class="footer-btm"><p>© 2026 Formly — Educational purposes only.</p><div class="fbl"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></div></div>
+
+<script>
+// ── PLAN DATABASE ─────────────────────────────────────────
+const PLANS={
+  'fat-loss':{
+    badge:'🔥',name:'High-Protein Fat Loss Plan',
+    desc:'A 20% caloric deficit with high protein intake to burn fat while protecting muscle mass. Combines 4 days of resistance training with 2 cardio sessions per week for maximum fat loss results.',
+    macros:{p:38,c:32,f:30},
+    tips:['Keep protein at 2g per kg bodyweight — this preserves muscle while in a deficit','Strength training 4×/week prevents muscle loss during fat loss phase','Do cardio on separate days from weights, or after lifting — never before','Track everything for the first 2 weeks to calibrate your portions accurately'],
+    meals:{'male':[
+      {t:'7:00',n:'Egg white omelette & oats',d:'5 egg whites, 40g oats, berries, black coffee',k:365},
+      {t:'10:30',n:'Greek yoghurt bowl',d:'200g 0% Greek yoghurt, 20g walnuts, cinnamon',k:218},
+      {t:'1:00',n:'Chicken & quinoa salad',d:'180g grilled chicken, 80g quinoa, mixed leaves, lemon dressing',k:475},
+      {t:'4:30',n:'Protein shake',d:'1 scoop whey in water, 1 apple',k:195},
+      {t:'7:30',n:'Baked salmon & veg',d:'160g salmon, broccoli, courgette, 80g sweet potato, olive oil',k:498}
+    ],'female':[
+      {t:'7:30',n:'Protein smoothie',d:'1 scoop vanilla whey, 150g frozen berries, ½ banana, 100ml oat milk',k:310},
+      {t:'1:00',n:'Chicken Caesar salad',d:'130g chicken breast, romaine, parmesan, light dressing, no croutons',k:372},
+      {t:'4:00',n:'Apple & almond butter',d:'1 apple, 1 tbsp almond butter',k:183},
+      {t:'7:30',n:'Baked cod & quinoa',d:'130g cod, 70g quinoa, roasted courgette, tomatoes, olive oil',k:388}
+    ]},
+    days:[1,0,1,0,1,1,0],dayLabels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+    exercises:[
+      {n:'Barbell back squat',s:'4 × 10–12',tag:'Legs'},
+      {n:'Romanian deadlift',s:'4 × 12',tag:'Hamstrings'},
+      {n:'Incline dumbbell press',s:'3 × 12',tag:'Chest'},
+      {n:'Cable lat pulldown',s:'4 × 12',tag:'Back'},
+      {n:'HIIT sprints (finisher)',s:'8 × 20s on / 40s off',tag:'Fat burn'},
+    ],
+    workoutIntro:'Resistance training 4 days per week preserves muscle during your deficit. Cardio sessions on alternate days burn additional calories without interfering with recovery.',
+    tips2:[
+      {icon:'🔥',title:'Never go below 1,200 kcal',text:'Extreme restriction causes muscle loss and metabolic slowdown. A moderate 20% deficit is optimal.'},
+      {icon:'💪',title:'Lift heavy to preserve muscle',text:'Strength training signals to your body that muscle is needed — it will burn fat preferentially instead.'},
+      {icon:'😴',title:'Sleep 8 hours minimum',text:'Poor sleep raises ghrelin (hunger) by 28% and reduces leptin (fullness) by 15% — ruining your diet.'},
+      {icon:'🚶',title:'Add 8,000 steps daily',text:'Walking burns 300–400 extra calories without interfering with muscle recovery. Simple and free.'},
+    ],
+    steps:[
+      {n:1,title:'Weeks 1–2: Calibrate',text:'Track every meal for 2 weeks using MyFitnessPal. Weigh food. Establish your real intake baseline.'},
+      {n:2,title:'Weeks 3–6: Deficit phase',text:'Eat at your calculated calorie target. Lift 4×/week. Cardio 2×/week. Expect 0.5–1kg loss per week.'},
+      {n:3,title:'Weeks 7–10: Assess & adjust',text:'Take measurements and photos. If loss has stalled, reduce calories by 100–150 kcal per day.'},
+      {n:4,title:'Weeks 11–12: Diet break',text:'Eat at maintenance for 1–2 weeks. Resets leptin and hormones. Come back stronger for the next phase.'},
+    ],
+    exGoal:'fat-loss',dietAnchor:'fat-loss'
+  },
+  'muscle':{
+    badge:'💪',name:'Clean Bulk — Muscle Gain Plan',
+    desc:'A 10% caloric surplus with high protein to fuel serious muscle growth. Heavy compound lifts in the hypertrophy rep range (8–12), progressive overload every session, and adequate recovery.',
+    macros:{p:30,c:50,f:20},
+    meals:{'male':[
+      {t:'7:00',n:'Oats, eggs & milk',d:'80g oats, 4 whole eggs, 1 banana, 200ml whole milk',k:728},
+      {t:'10:30',n:'Protein shake & fruit',d:'1.5 scoops whey in whole milk, 1 orange, 25g peanuts',k:488},
+      {t:'1:00',n:'Beef & rice bowl',d:'200g lean beef mince, 140g cooked rice, mixed peppers, soy sauce',k:678},
+      {t:'5:00',n:'Pre-workout carbs',d:'50g oats, 1 banana, black coffee',k:305},
+      {t:'8:00',n:'Chicken pasta',d:'180g chicken breast, 100g dry pasta, tomato sauce, parmesan',k:678},
+      {t:'10:00',n:'Casein shake',d:'1 scoop casein in whole milk before bed',k:272}
+    ],'female':[
+      {t:'7:00',n:'Protein porridge',d:'65g oats, 1 scoop vanilla protein, 1 banana, 1 tbsp almond butter',k:528},
+      {t:'12:30',n:'Salmon & quinoa',d:'150g salmon, 80g quinoa, asparagus, lemon, olive oil',k:578},
+      {t:'4:30',n:'Post-workout shake',d:'1.5 scoops whey in almond milk, 1 apple',k:282},
+      {t:'7:30',n:'Turkey stir-fry',d:'170g turkey strips, 100g noodles, mixed veg, sesame oil',k:578},
+      {t:'9:30',n:'Cottage cheese bowl',d:'200g cottage cheese, berries, 1 tsp honey',k:228}
+    ]},
+    days:[1,1,1,0,1,1,0],dayLabels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+    exercises:[
+      {n:'Barbell back squat',s:'4 × 8–12',tag:'Legs'},
+      {n:'Barbell bench press',s:'4 × 8–12',tag:'Chest'},
+      {n:'Pull-ups / Lat pulldown',s:'4 × 8–12',tag:'Back'},
+      {n:'Romanian deadlift',s:'3 × 10',tag:'Hamstrings'},
+      {n:'Overhead press',s:'3 × 10',tag:'Shoulders'},
+    ],
+    workoutIntro:'Push/Pull/Legs split — 5 training days per week. Focus on compound movements with progressive overload. Rest 60–90 seconds between sets for hypertrophy.',
+    tips2:[
+      {icon:'📈',title:'Progressive overload every session',text:'Add 2.5kg or 1 rep per set each week. This is the only way muscle grows — it must be consistently challenged.'},
+      {icon:'🥩',title:'Hit protein every single day',text:'Muscle protein synthesis stays elevated 24–48h post-workout. Missing protein on rest days kills gains.'},
+      {icon:'😴',title:'9 hours sleep = more growth hormone',text:'70–80% of daily growth hormone is released in the first 3 hours of deep sleep. This is when you actually grow.'},
+      {icon:'⚖️',title:'Weigh weekly, not daily',text:'Scale fluctuates 1–3kg daily from water. Compare weekly averages. Aim for +0.25–0.5kg lean mass per week.'},
+    ],
+    steps:[
+      {n:1,title:'Weeks 1–4: Foundation',text:'Learn the big compound movements with correct form. Use 70% of your working weight and focus purely on technique.'},
+      {n:2,title:'Weeks 5–8: Overload phase',text:'Add weight or reps every session. Track every set. Eat at your calorie surplus every single day including rest days.'},
+      {n:3,title:'Weeks 9–10: Peak week',text:'Deload at 50% volume to allow nervous system recovery. You\'ll feel stronger coming back.'},
+      {n:4,title:'Weeks 11–12: Assess',text:'Take photos and measurements. Compare to week 1. Expect 1.5–2.5kg lean mass gained if consistent.'},
+    ],
+    exGoal:'muscle',dietAnchor:'muscle-gain'
+  },
+  'weight-loss':{
+    badge:'⚖️',name:'Sustainable Weight Loss Plan',
+    desc:'A moderate caloric deficit built around Mediterranean-style whole foods for sustainable, permanent weight loss without restriction or obsessive tracking. Target: 0.25–0.5kg per week.',
+    macros:{p:20,c:50,f:30},
+    meals:{'male':[
+      {t:'8:00',n:'Wholegrain toast & eggs',d:'2 eggs, 2 wholegrain toast, sliced tomato, olive oil drizzle',k:428},
+      {t:'1:00',n:'Greek salad & sardines',d:'Mixed leaves, feta, olives, cucumber, sardines, olive oil & lemon',k:472},
+      {t:'4:30',n:'Hummus & veg sticks',d:'80g hummus, carrot sticks, celery, 1 small pitta',k:258},
+      {t:'7:30',n:'Baked sea bass & lentils',d:'150g sea bass, 100g lentils, wilted spinach, olive oil',k:518}
+    ],'female':[
+      {t:'8:00',n:'Oat bran porridge',d:'40g oat bran, 200ml skimmed milk, almonds, berries',k:352},
+      {t:'1:00',n:'Veggie chicken soup',d:'Broth, chicken, lentils, carrots, celery, fresh herbs',k:378},
+      {t:'4:00',n:'Yoghurt & pear',d:'150g low-fat yoghurt, 1 pear, 10g mixed seeds',k:193},
+      {t:'7:30',n:'Baked chicken & brown rice',d:'130g chicken, 70g brown rice, green beans, roasted carrots',k:478}
+    ]},
+    days:[1,0,1,0,1,0,0],dayLabels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+    exercises:[
+      {n:'Brisk walking / LISS',s:'45–60 min',tag:'Cardio'},
+      {n:'Bodyweight squats',s:'3 × 15',tag:'Legs'},
+      {n:'Push-ups',s:'3 × 10–15',tag:'Chest'},
+      {n:'Resistance band rows',s:'3 × 15',tag:'Back'},
+      {n:'Yoga / stretching',s:'20 min',tag:'Recovery'},
+    ],
+    workoutIntro:'3 days exercise per week — sustainable for long-term consistency. Cardio walks daily add significant calorie burn without fatigue. Build the habit first, then increase intensity.',
+    tips2:[
+      {icon:'🌿',title:'Focus on food quality first',text:'Prioritise vegetables, lean protein, and whole grains. Calorie quality determines hunger and energy, not just numbers.'},
+      {icon:'🚶',title:'10,000 steps changes everything',text:'Daily walking is the single best predictor of long-term weight loss success. It\'s sustainable, free, and compounds.'},
+      {icon:'⏱️',title:'Eat slowly — take 20+ minutes',text:'Leptin (the fullness hormone) takes 15–20 minutes to signal satiation. Eating slowly prevents overeating naturally.'},
+      {icon:'🍷',title:'Reduce alcohol first',text:'Alcohol is 7 kcal/g, blocks fat burning for 6–8 hours, and lowers inhibition around food. Cutting it alone can restart weight loss.'},
+    ],
+    steps:[
+      {n:1,title:'Weeks 1–3: Habits first',text:'Add one healthy habit per week. Walk daily, eat protein at breakfast, reduce alcohol. No restriction yet.'},
+      {n:2,title:'Weeks 4–7: Moderate deficit',text:'Reduce daily intake by 300–400 kcal through portion reduction and food swaps. Add 2 exercise sessions.'},
+      {n:3,title:'Weeks 8–10: Build momentum',text:'Exercise 3×/week minimum. Weight loss should be 0.25–0.5kg/week. Faster = muscle loss risk.'},
+      {n:4,title:'Weeks 11–12: Lifestyle lock-in',text:'The habits you\'ve built must become identity, not willpower. Make them non-negotiable and permanent.'},
+    ],
+    exGoal:'weight-loss',dietAnchor:'weight-loss'
+  },
+  'recomp':{
+    badge:'🔄',name:'Body Recomposition Plan',
+    desc:'Eating at maintenance calories with very high protein to lose fat and build muscle simultaneously. Progress is slower but your body composition dramatically improves. Best for beginners and returners.',
+    macros:{p:40,c:35,f:25},
+    meals:{'male':[
+      {t:'7:00',n:'Egg white omelette',d:'6 egg whites, 1 whole egg, avocado, 1 wholegrain toast',k:418},
+      {t:'1:00',n:'Turkey wrap',d:'150g turkey breast, wholegrain wrap, lettuce, hummus, cucumber',k:478},
+      {t:'4:30',n:'Greek yoghurt & nuts',d:'200g 0% Greek yoghurt, 20g walnuts, 1 tsp honey',k:248},
+      {t:'7:30',n:'Cod & sweet potato',d:'175g baked cod, 200g sweet potato, asparagus, olive oil',k:518}
+    ],'female':[
+      {t:'7:00',n:'Protein oats',d:'50g oats, 1 scoop vanilla protein, 100ml almond milk, berries',k:368},
+      {t:'12:30',n:'Tuna & sweet potato',d:'120g tuna, 150g sweet potato, side salad, olive oil dressing',k:418},
+      {t:'4:30',n:'Cottage cheese',d:'150g low-fat cottage cheese, ½ cup blueberries',k:193},
+      {t:'7:30',n:'Chicken & roasted veg',d:'140g chicken breast, roasted peppers, courgette, garlic, olive oil',k:398}
+    ]},
+    days:[1,0,1,0,1,0,0],dayLabels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+    exercises:[
+      {n:'Goblet squat',s:'3 × 12–15',tag:'Legs'},
+      {n:'Dumbbell bench press',s:'3 × 12',tag:'Chest'},
+      {n:'Cable lat pulldown',s:'3 × 12',tag:'Back'},
+      {n:'Dumbbell shoulder press',s:'3 × 12',tag:'Shoulders'},
+      {n:'Plank holds',s:'3 × 45 sec',tag:'Core'},
+    ],
+    workoutIntro:'Upper/Lower split — 4 days per week. Keep intensity moderate and focus on mind-muscle connection. No need to go heavy; progressive overload through reps and form is the goal.',
+    tips2:[
+      {icon:'🔄',title:'Patient is the key word here',text:'Recomp takes 16–24 weeks to show visible results. Stick to the process and trust body composition measurements, not the scale.'},
+      {icon:'🥩',title:'40% protein is non-negotiable',text:'High protein at maintenance is the mechanism behind recomp. Lower protein and the fat loss stops.'},
+      {icon:'📸',title:'Progress photos every 4 weeks',text:'The scale won\'t move (you\'re at maintenance). Progress photos and tape measurements are your only feedback tool.'},
+      {icon:'💤',title:'Sleep is the recomp accelerator',text:'Deep sleep releases GH which builds muscle from food. Better sleep quality directly increases your recomp rate.'},
+    ],
+    steps:[
+      {n:1,title:'Weeks 1–4: Establish baseline',text:'Eat at precise maintenance. Lift 4×/week. Take weekly photos and waist measurements.'},
+      {n:2,title:'Weeks 5–10: Trust the process',text:'Scale weight stays similar but body fat is dropping and muscle is growing. Judge by photos and measurements only.'},
+      {n:3,title:'Weeks 11–14: Refine',text:'If fat loss has stalled but muscle is growing, reduce carbs by 50g on rest days only.'},
+      {n:4,title:'After week 16: Reassess goal',text:'By now you\'ve built a solid foundation. Choose dedicated cutting or bulking phase for faster results.'},
+    ],
+    exGoal:'muscle',dietAnchor:'recomp'
+  },
+  'strength':{
+    badge:'⚡',name:'Strength & Power Programme',
+    desc:'Progressive overload with the big 4 compound lifts (squat, deadlift, bench, overhead press) in low rep ranges (3–5) with full rest periods. Builds raw strength and neuromuscular efficiency.',
+    macros:{p:30,c:48,f:22},
+    meals:{'male':[
+      {t:'7:00',n:'Oats & protein',d:'100g oats, 2 scoops protein, 250ml whole milk, 2 bananas',k:918},
+      {t:'1:00',n:'Beef & rice bowl',d:'250g lean beef, 150g cooked rice, mixed veg, soy sauce',k:748},
+      {t:'5:00',n:'Pre-workout banana',d:'2 bananas, black coffee',k:218},
+      {t:'8:00',n:'Steak & potato',d:'280g sirloin steak, 280g baked potato, green beans, butter',k:868}
+    ],'female':[
+      {t:'7:00',n:'Protein pancakes',d:'2 scoops protein powder, 2 eggs, 50g oats, berries',k:468},
+      {t:'1:00',n:'Chicken & brown rice',d:'160g chicken breast, 80g brown rice, stir-fried veg',k:528},
+      {t:'4:30',n:'Pre-workout shake',d:'1.5 scoops whey in milk, 1 banana',k:368},
+      {t:'8:00',n:'Salmon & sweet potato',d:'160g salmon, 200g sweet potato, asparagus',k:568}
+    ]},
+    days:[1,0,1,0,1,0,0],dayLabels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+    exercises:[
+      {n:'Barbell back squat',s:'5 × 5',tag:'Strength'},
+      {n:'Conventional deadlift',s:'5 × 3',tag:'Strength'},
+      {n:'Barbell bench press',s:'5 × 5',tag:'Strength'},
+      {n:'Barbell overhead press',s:'5 × 5',tag:'Strength'},
+      {n:'Weighted pull-ups',s:'3 × 5',tag:'Strength'},
+    ],
+    workoutIntro:'3 days per week, full body each session. Full 3–5 minute rest between sets — this is essential for strength, not laziness. Add weight to every lift every session.',
+    tips2:[
+      {icon:'⚡',title:'3 min rest is not optional',text:'Strength requires ATP and phosphocreatine restoration. Short rest means less weight, less progress, less strength.'},
+      {icon:'📋',title:'Log every session',text:'Write down every set, rep, and weight. Strength training without a logbook is guesswork — you cannot progress what you don\'t track.'},
+      {icon:'🥩',title:'Eat at slight surplus',text:'Strength requires recovery. Being in a caloric deficit limits strength gains significantly — eat at maintenance or slightly above.'},
+      {icon:'🔄',title:'Deload every 4 weeks',text:'Neuromuscular fatigue accumulates invisibly. A planned deload week at 60% weight produces breakthrough strength the following week.'},
+    ],
+    steps:[
+      {n:1,title:'Weeks 1–2: Technique lock-in',text:'Use 60% of your estimated max. Perfect the big 4 movement patterns — film yourself from the side.'},
+      {n:2,title:'Weeks 3–7: Linear progression',text:'Add 2.5kg per session to upper body lifts, 5kg to lower body lifts. Miss a session, repeat the previous weight.'},
+      {n:3,title:'Week 8: First deload',text:'Drop to 60% weight for all lifts. Same movements, same sets, fewer reps. This is mandatory, not optional.'},
+      {n:4,title:'Weeks 9–12: Intermediate',text:'Increase weight weekly rather than every session. Add accessory movements for weak points identified in the first cycle.'},
+    ],
+    exGoal:'strength',dietAnchor:'muscle-gain'
+  },
+  'performance':{
+    badge:'🏃',name:'Performance & Conditioning Plan',
+    desc:'Combines strength training with cardiovascular conditioning for overall athletic fitness. 3 lifting days plus 2 conditioning sessions per week for endurance, power, and body composition.',
+    macros:{p:28,c:50,f:22},
+    meals:{'male':[
+      {t:'7:00',n:'Performance breakfast',d:'3 eggs, 2 wholegrain toast, banana, 200ml orange juice',k:618},
+      {t:'1:00',n:'Chicken, rice & veg',d:'200g chicken, 150g brown rice, broccoli, 2 tbsp olive oil',k:748},
+      {t:'4:30',n:'Pre-training fuel',d:'1 banana, 1 handful dates, black coffee',k:248},
+      {t:'8:00',n:'Salmon & quinoa',d:'180g salmon, 100g quinoa, asparagus, lemon',k:618}
+    ],'female':[
+      {t:'7:00',n:'Overnight oats',d:'60g oats, 200ml oat milk, 1 scoop protein, banana, chia seeds',k:478},
+      {t:'1:00',n:'Turkey rice bowl',d:'150g turkey mince, 80g rice, mixed veg, soy sauce',k:478},
+      {t:'4:30',n:'Energy snack',d:'1 banana, 20g almonds',k:218},
+      {t:'7:30',n:'Tuna pasta',d:'130g tuna, 80g dry pasta, tomato sauce, olive oil',k:518}
+    ]},
+    days:[1,1,0,1,1,0,0],dayLabels:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],
+    exercises:[
+      {n:'Barbell squat',s:'3 × 8',tag:'Strength'},
+      {n:'HIIT cycling intervals',s:'8 × 30s on / 90s off',tag:'Cardio'},
+      {n:'Deadlift',s:'3 × 5',tag:'Strength'},
+      {n:'Jump rope',s:'3 × 5 min',tag:'Cardio'},
+      {n:'Bench press + Pull-ups superset',s:'3 × 10',tag:'Upper body'},
+    ],
+    workoutIntro:'4 sessions per week alternating strength and conditioning. Keep strength days and cardio days separate where possible. Prioritise sleep — performance athletes need 9+ hours.',
+    tips2:[
+      {icon:'⚡',title:'Carbohydrates are your fuel',text:'Performance demands glycogen. Do not restrict carbs around training — eat starchy carbs 2–3 hours before sessions.'},
+      {icon:'💧',title:'Hydration is a performance drug',text:'2% dehydration drops endurance by 10% and strength by 8%. Pre-hydrate and replace 150% of sweat lost.'},
+      {icon:'🔄',title:'Periodise your training',text:'Vary intensity weekly: one heavy week, one medium, one light. This prevents plateau and reduces injury risk.'},
+      {icon:'😴',title:'9 hours sleep for athletes',text:'Performance athletes who sleep 9+ hours show 20% faster sprint times, improved reaction times, and fewer injuries.'},
+    ],
+    steps:[
+      {n:1,title:'Weeks 1–3: Aerobic base',text:'Build your cardio base first. Keep strength work at moderate intensity. Focus on technique in both domains.'},
+      {n:2,title:'Weeks 4–8: Build intensity',text:'Add HIIT intervals. Increase strength loads. Sessions should be challenging but recoverable within 24 hours.'},
+      {n:3,title:'Weeks 9–10: Peak week',text:'Hardest training of the cycle. Push personal records in both strength and conditioning metrics.'},
+      {n:4,title:'Weeks 11–12: Recovery & test',text:'Deload week followed by performance testing. Compare 5k time, max lift weights, and body measurements to week 1.'},
+    ],
+    exGoal:'cardio',dietAnchor:'weight-loss'
+  }
+};
+
+// ── RENDER RESULT ──────────────────────────────────────────
+const params=new URLSearchParams(location.search);
+const goal=params.get('goal')||'fat-loss';
+const sex=params.get('sex')||'male';
+const weight=+(params.get('weight')||75);
+const cal=+(params.get('cal')||1800);
+const prot=+(params.get('prot')||150);
+const tdee=+(params.get('tdee')||2000);
+const bt=params.get('bt')||'mesomorph';
+const dietAnchor=params.get('dietAnchor')||'fat-loss';
+const exGoalParam=params.get('exGoal')||'fat-loss';
+
+const plan=PLANS[goal]||PLANS['fat-loss'];
+
+// ── HERO ──────────────────────────────────────────────────
+document.getElementById('rh-badge').textContent=plan.badge;
+document.getElementById('rh-name').textContent=plan.name;
+document.getElementById('rh-desc').textContent=plan.desc;
+
+// Pillars
+const goalCalLabel=goal==='fat-loss'||goal==='weight-loss'?'Fat loss target':'Daily calories';
+document.getElementById('pillars').innerHTML=`
+  <div class="pillar"><div class="pillar-val">${cal.toLocaleString()}</div><div class="pillar-lbl">kcal/day</div></div>
+  <div class="pillar"><div class="pillar-val">${prot}g</div><div class="pillar-lbl">Protein/day</div></div>
+  <div class="pillar"><div class="pillar-val">${Math.round(tdee*.8).toLocaleString()}</div><div class="pillar-lbl">Deficit (fat loss)</div></div>
+  <div class="pillar"><div class="pillar-val">${plan.days.filter(Boolean).length}</div><div class="pillar-lbl">Training days/wk</div></div>
+  <div class="pillar"><div class="pillar-val">${bt.charAt(0).toUpperCase()+bt.slice(1)}</div><div class="pillar-lbl">Body type</div></div>
+`;
+
+// Macros
+const m=plan.macros;
+document.getElementById('macro-section').innerHTML=`
+  <div class="macro-title">Your macro split</div>
+  <div class="macro-bar"><div class="mb-p" style="width:${m.p}%"></div><div class="mb-c" style="width:${m.c}%"></div><div class="mb-f" style="width:${m.f}%"></div></div>
+  <div class="macro-labels">
+    <span><span class="ml-dot" style="background:var(--lime)"></span>Protein ${m.p}% · ${Math.round(cal*m.p/100/4)}g/day</span>
+    <span><span class="ml-dot" style="background:rgba(255,255,255,.25)"></span>Carbs ${m.c}% · ${Math.round(cal*m.c/100/4)}g/day</span>
+    <span><span class="ml-dot" style="background:var(--stone-light)"></span>Fat ${m.f}% · ${Math.round(cal*m.f/100/9)}g/day</span>
+  </div>
+`;
+
+// Action buttons
+document.getElementById('action-btns').innerHTML=`
+  <a href="/diet#${dietAnchor}" class="btn-lime">📋 View my full diet plan →</a>
+  <a href="/exercises?goal=${plan.exGoal}" class="btn-outline">💪 See recommended exercises →</a>
+`;
+
+// ── MEALS ─────────────────────────────────────────────────
+const meals=(plan.meals[sex]||plan.meals['male']);
+const calNote=sex==='female'?`Meals calibrated for ~${cal.toLocaleString()} kcal for women.`:`Meals calibrated for ~${cal.toLocaleString()} kcal. Scale portions up or down based on your exact TDEE.`;
+document.getElementById('meal-intro').textContent=calNote;
+document.getElementById('meal-plan').innerHTML=meals.map(m=>`
+  <div class="meal-row">
+    <div class="meal-time">${m.t}</div>
+    <div class="meal-content">
+      <h4>${m.n}</h4>
+      <p>${m.d}</p>
+      <span class="meal-kcal">${m.k} kcal</span>
+    </div>
+  </div>`).join('');
+
+// ── WORKOUT ───────────────────────────────────────────────
+document.getElementById('workout-title').textContent='💪 Your '+plan.name.replace(' Plan','').replace('Sustainable ','').replace('Body ','')+ ' workout plan';
+document.getElementById('workout-intro').textContent=plan.workoutIntro;
+document.getElementById('workout-days').innerHTML=plan.dayLabels.map((d,i)=>`<div class="wd ${plan.days[i]?'on':'off'}">${d}</div>`).join('');
+document.getElementById('workout-exercises').innerHTML=plan.exercises.map(e=>`
+  <div class="workout-ex">
+    <span class="we-name">${e.n}</span>
+    <div style="display:flex;gap:.5rem;align-items:center">
+      <span class="we-sets">${e.s}</span>
+      <span class="we-badge">${e.tag}</span>
+    </div>
+  </div>`).join('');
+document.getElementById('workout-link').href=`exercises.html?goal=${plan.exGoal}`;
+
+// ── KEY TIPS ──────────────────────────────────────────────
+document.getElementById('tips-intro').textContent=`The most important factors for your ${goal.replace('-',' ')} goal — beyond just diet and training.`;
+document.getElementById('tips-grid').innerHTML=plan.tips2.map(t=>`
+  <div class="tip-item">
+    <div class="tip-item-icon">${t.icon}</div>
+    <div><h4>${t.title}</h4><p>${t.text}</p></div>
+  </div>`).join('');
+
+// ── STEPS ─────────────────────────────────────────────────
+document.getElementById('steps-grid').innerHTML=plan.steps.map(s=>`
+  <div class="step">
+    <div class="step-num">${s.n}</div>
+    <h4>${s.title}</h4>
+    <p>${s.text}</p>
+  </div>`).join('');
+
+// ── EXPLORE LINKS ─────────────────────────────────────────
+document.getElementById('full-diet-link').href=`diet.html#${dietAnchor}`;
+document.getElementById('full-ex-link').href=`exercises.html?goal=${plan.exGoal}`;
+
+// GA event
+typeof gtag!=='undefined'&&gtag('event','plan_viewed',{goal:goal,sex:sex,body_type:bt});
+</script>
+</body>
+</html>
